@@ -16,3 +16,5 @@ secrets/
 keystore/
 # Supplied course material is not published with the portfolio
 *.pdf
+__pycache__/
+*.pyc

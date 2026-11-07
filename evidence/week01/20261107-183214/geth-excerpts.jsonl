@@ -1,0 +1,36 @@
+{"t": "2026-11-07T18:32:15.7336399+09:00", "lvl": "info", "msg": "Selected snap sync state syncer", "version": 1}
+{"t": "2026-11-07T18:32:15.8088473+09:00", "lvl": "info", "msg": "Loaded JWT secret file", "path": "${PROJECT_ROOT}\\.local\\hoodi\\20261107-183214\\jwt.hex"}
+{"t": "2026-11-07T18:32:15.8165047+09:00", "lvl": "info", "msg": "HTTP server started", "endpoint": "127.0.0.1:8545", "auth": false, "prefix": "", "cors": "", "vhosts": "localhost"}
+{"t": "2026-11-07T18:32:15.8170107+09:00", "lvl": "info", "msg": "HTTP server started", "endpoint": "127.0.0.1:8551", "auth": true, "prefix": "", "cors": "localhost", "vhosts": "localhost,127.0.0.1"}
+{"t": "2026-11-07T18:34:05.4048654+09:00", "lvl": "warn", "msg": "Ignoring payload while snap syncing", "number": 3967618, "hash": "0xdb51537b96a2dfe6451586994293e558e71b7a58c20e5d8efc6344e9f7f909b0", "reason": "forced head needed for startup"}
+{"t": "2026-11-07T18:34:12.1663303+09:00", "lvl": "warn", "msg": "Ignoring payload while snap syncing", "number": 3967619, "hash": "0x39845d6b9c92a19a4a4e9e8708130c08183b51e4b5d19314490273b832ad999c", "reason": "forced head needed for startup"}
+{"t": "2026-11-07T18:35:39.3263043+09:00", "lvl": "warn", "msg": "Ignoring payload while snap syncing", "number": 3967703, "hash": "0xa3b824ac0f66296540558a17f75cb583aeb6bd152a838a79a8148fe302a2c2fd", "reason": "forced head needed for startup"}
+{"t": "2026-11-07T18:35:39.5069565+09:00", "lvl": "info", "msg": "Forkchoice requested sync to new head", "number": "3967703", "hash": "0xa3b824ac0f66296540558a17f75cb583aeb6bd152a838a79a8148fe302a2c2fd", "finalized": "unknown"}
+{"t": "2026-11-07T18:35:40.5320174+09:00", "lvl": "info", "msg": "Syncing beacon headers", "downloaded": 1536, "left": 3966166, "eta": "44m5.515s"}
+{"t": "2026-11-07T18:35:48.7413058+09:00", "lvl": "info", "msg": "Forkchoice requested sync to new head", "number": "3967704", "hash": "0x9c12cb6664d183ae6ec85a8048c3ab1c2212ed6f7d871fa3f8a1dc3f2a13d901", "finalized": "unknown"}
+{"t": "2026-11-07T18:35:50.0460311+09:00", "lvl": "info", "msg": "Syncing beacon headers", "downloaded": 71168, "left": 3896534, "eta": "9m36.998s"}
+{"t": "2026-11-07T18:37:19.4859907+09:00", "lvl": "warn", "msg": "Header request timed out, dropping peer", "elapsed": "1.636269969s"}
+{"t": "2026-11-07T18:37:25.3675274+09:00", "lvl": "warn", "msg": "Header request timed out, dropping peer", "elapsed": "1.511096655s"}
+{"t": "2026-11-07T18:42:28.4843932+09:00", "lvl": "warn", "msg": "Header request timed out, dropping peer", "elapsed": "1.50000001s"}
+{"t": "2026-11-07T18:42:30.6091064+09:00", "lvl": "info", "msg": "Syncing beacon headers", "downloaded": 3967702, "left": 0, "eta": "0s"}
+{"t": "2026-11-07T18:42:30.9184352+09:00", "lvl": "info", "msg": "Syncing: chain download in progress", "synced": "0.00%", "chain": "500.00 B", "headers": "1@447.00B", "bodies": "1@29.00B", "receipts": "1@24.00B", "inflight": "9+9", "idle": "0+0", "throttled": 0, "eta": "280h58m4.283s"}
+{"t": "2026-11-07T18:42:39.1009638+09:00", "lvl": "info", "msg": "Syncing: state download in progress", "synced": "0.10%", "state": "109.86 MiB", "accounts": "54824@10.18MiB", "slots": "432,532@91.77MiB", "codes": "8575@7.91MiB", "eta": "2h15m3.585s"}
+{"t": "2026-11-07T18:42:39.6424333+09:00", "lvl": "info", "msg": "Syncing: chain download in progress", "synced": "0.04%", "chain": "12.73 MiB", "headers": "1472@524.92KiB", "bodies": "1472@11.61MiB", "receipts": "1472@617.68KiB", "inflight": "9+9", "idle": "0+0", "throttled": 0, "eta": "6h43m15.594s"}
+{"t": "2026-11-07T18:42:47.1136845+09:00", "lvl": "info", "msg": "Syncing: state download in progress", "synced": "0.31%", "state": "181.75 MiB", "accounts": "161,849@31.22MiB", "slots": "614,991@132.62MiB", "codes": "19488@17.90MiB", "eta": "1h28m21.513s"}
+{"t": "2026-11-07T18:45:02.7943798+09:00", "lvl": "warn", "msg": "Unexpected storage ranges packet", "reqid": 6176953182679483557}
+{"t": "2026-11-07T18:45:02.8886477+09:00", "lvl": "warn", "msg": "Unexpected storage ranges packet", "reqid": 8918649513627327405}
+{"t": "2026-11-07T18:46:16.1074046+09:00", "lvl": "warn", "msg": "Database compacting, degraded performance", "database": "${PROJECT_ROOT}\\data\\hoodi\\20261107-183214\\geth\\geth\\chaindata"}
+{"t": "2026-11-07T18:47:37.9451254+09:00", "lvl": "warn", "msg": "Database compacting, degraded performance", "database": "${PROJECT_ROOT}\\data\\hoodi\\20261107-183214\\geth\\geth\\chaindata"}
+{"t": "2026-11-07T18:52:03.9962859+09:00", "lvl": "info", "msg": "Forkchoice requested sync to new head", "number": "3967776", "hash": "0xf4e6884069d5d647fd2a489fd1037a28e94a301bca1d63fb0568ede1ea4ab42d", "finalized": "3967706"}
+{"t": "2026-11-07T18:52:12.0895306+09:00", "lvl": "warn", "msg": "Database compacting, degraded performance", "database": "${PROJECT_ROOT}\\data\\hoodi\\20261107-183214\\geth\\geth\\chaindata"}
+{"t": "2026-11-07T18:52:15.3856852+09:00", "lvl": "info", "msg": "Got interrupt, shutting down..."}
+{"t": "2026-11-07T18:52:15.3891+09:00", "lvl": "info", "msg": "HTTP server stopped", "endpoint": "127.0.0.1:8545"}
+{"t": "2026-11-07T18:52:18.2013626+09:00", "lvl": "info", "msg": "Syncing: chain download in progress", "synced": "10.23%", "chain": "1.19 GiB", "headers": "406,066@159.42MiB", "bodies": "406,066@891.59MiB", "receipts": "406,066@169.58MiB", "inflight": "3+0", "idle": "0+9", "throttled": 85, "eta": "1h25m53.434s"}
+{"t": "2026-11-07T18:52:18.6956802+09:00", "lvl": "info", "msg": "HTTP server stopped", "endpoint": "127.0.0.1:8551"}
+{"t": "2026-11-07T18:52:19.2984392+09:00", "lvl": "info", "msg": "Syncing: state download in progress", "synced": "7.41%", "state": "4.76 GiB", "accounts": "3,890,443@820.66MiB", "slots": "18,908,466@3.61GiB", "codes": "388,723@354.05MiB", "eta": "2h2m27.396s"}
+{"t": "2026-11-07T18:52:20.7301691+09:00", "lvl": "warn", "msg": "Unexpected storage ranges packet", "reqid": 1076603255945593369}
+{"t": "2026-11-07T18:52:55.2197724+09:00", "lvl": "error", "msg": "Beacon backfilling failed", "err": "content processing canceled (requested)"}
+{"t": "2026-11-07T18:52:55.5718162+09:00", "lvl": "info", "msg": "Ethereum protocol stopped"}
+{"t": "2026-11-07T18:52:55.5791186+09:00", "lvl": "info", "msg": "Transaction pool stopped"}
+{"t": "2026-11-07T18:52:56.6868191+09:00", "lvl": "info", "msg": "Failed to journal in-memory trie nodes", "err": "layer stale"}
+{"t": "2026-11-07T18:52:57.8651488+09:00", "lvl": "info", "msg": "Blockchain stopped"}

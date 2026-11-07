@@ -1,0 +1,483 @@
+# HELP backfill_batch_blobs_download_ms BlobSidecar download time, in ms.
+# HELP backfill_batch_columns_download_ms DataColumnSidecars download time, in ms.
+# HELP backfill_batch_columns_verify_ms DataColumnSidecars verification time, in ms.
+# HELP backfill_blobs_download_count Number of BlobSidecar values downloaded from peers for backfill.
+# HELP backfill_blobs_downloaded_bytes BlobSidecar bytes downloaded from peers for backfill.
+# HELP backfill_data_column_sidecar_downloaded_bytes DataColumnSidecar bytes downloaded from peers for backfill.
+# TYPE backfill_data_column_sidecar_downloaded_bytes counter
+backfill_data_column_sidecar_downloaded_bytes 0
+# HELP beacon_data_column_sidecar_computation_milliseconds Captures the time taken to compute data column sidecars from blobs.
+# TYPE beacon_data_column_sidecar_computation_milliseconds histogram
+beacon_data_column_sidecar_computation_milliseconds_bucket{le="25"} 0
+beacon_data_column_sidecar_computation_milliseconds_bucket{le="50"} 0
+beacon_data_column_sidecar_computation_milliseconds_bucket{le="100"} 0
+beacon_data_column_sidecar_computation_milliseconds_bucket{le="250"} 0
+beacon_data_column_sidecar_computation_milliseconds_bucket{le="500"} 0
+beacon_data_column_sidecar_computation_milliseconds_bucket{le="750"} 0
+beacon_data_column_sidecar_computation_milliseconds_bucket{le="1000"} 0
+beacon_data_column_sidecar_computation_milliseconds_bucket{le="+Inf"} 0
+beacon_data_column_sidecar_computation_milliseconds_sum 0
+beacon_data_column_sidecar_computation_milliseconds_count 0
+# HELP beacon_data_column_sidecar_gossip_verification_milliseconds Captures the time taken to verify data column sidecars.
+# TYPE beacon_data_column_sidecar_gossip_verification_milliseconds histogram
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="2"} 0
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="5"} 3
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="10"} 35
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="25"} 168
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="50"} 339
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="75"} 367
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="100"} 373
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="250"} 374
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="500"} 374
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="1000"} 374
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="2000"} 374
+beacon_data_column_sidecar_gossip_verification_milliseconds_bucket{le="+Inf"} 374
+beacon_data_column_sidecar_gossip_verification_milliseconds_sum 10994
+beacon_data_column_sidecar_gossip_verification_milliseconds_count 374
+# HELP beacon_data_column_sidecar_inclusion_proof_verification_milliseconds Captures the time taken to verify data column sidecar inclusion proof.
+# TYPE beacon_data_column_sidecar_inclusion_proof_verification_milliseconds histogram
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_bucket{le="5"} 493
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_bucket{le="10"} 493
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_bucket{le="50"} 494
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_bucket{le="100"} 494
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_bucket{le="150"} 494
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_bucket{le="250"} 494
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_bucket{le="500"} 494
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_bucket{le="1000"} 494
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_bucket{le="2000"} 494
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_bucket{le="+Inf"} 494
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_sum 17
+beacon_data_column_sidecar_inclusion_proof_verification_milliseconds_count 494
+# HELP beacon_data_column_sidecar_processing_requests_total Count the number of data column sidecars submitted for verification
+# TYPE beacon_data_column_sidecar_processing_requests_total counter
+beacon_data_column_sidecar_processing_requests_total 659
+# HELP beacon_data_column_sidecar_processing_successes_total Count the number of data column sidecars verified for gossip
+# TYPE beacon_data_column_sidecar_processing_successes_total counter
+beacon_data_column_sidecar_processing_successes_total 374
+# HELP beacon_kzg_verification_data_column_batch_milliseconds Captures the time taken for batched data column kzg verification.
+# TYPE beacon_kzg_verification_data_column_batch_milliseconds histogram
+beacon_kzg_verification_data_column_batch_milliseconds_bucket{path="direct",le="5"} 3
+beacon_kzg_verification_data_column_batch_milliseconds_bucket{path="direct",le="10"} 49
+beacon_kzg_verification_data_column_batch_milliseconds_bucket{path="direct",le="50"} 410
+beacon_kzg_verification_data_column_batch_milliseconds_bucket{path="direct",le="100"} 448
+beacon_kzg_verification_data_column_batch_milliseconds_bucket{path="direct",le="150"} 450
+beacon_kzg_verification_data_column_batch_milliseconds_bucket{path="direct",le="250"} 451
+beacon_kzg_verification_data_column_batch_milliseconds_bucket{path="direct",le="500"} 451
+beacon_kzg_verification_data_column_batch_milliseconds_bucket{path="direct",le="1000"} 453
+beacon_kzg_verification_data_column_batch_milliseconds_bucket{path="direct",le="2000"} 453
+beacon_kzg_verification_data_column_batch_milliseconds_bucket{path="direct",le="+Inf"} 453
+beacon_kzg_verification_data_column_batch_milliseconds_sum{path="direct"} 14690
+beacon_kzg_verification_data_column_batch_milliseconds_count{path="direct"} 453
+# HELP beacon_partial_data_column_sidecar_computation_milliseconds Captures the time taken to compute partial data column sidecars from blobs.
+# TYPE beacon_partial_data_column_sidecar_computation_milliseconds histogram
+beacon_partial_data_column_sidecar_computation_milliseconds_bucket{le="25"} 66
+beacon_partial_data_column_sidecar_computation_milliseconds_bucket{le="50"} 67
+beacon_partial_data_column_sidecar_computation_milliseconds_bucket{le="100"} 67
+beacon_partial_data_column_sidecar_computation_milliseconds_bucket{le="250"} 67
+beacon_partial_data_column_sidecar_computation_milliseconds_bucket{le="500"} 67
+beacon_partial_data_column_sidecar_computation_milliseconds_bucket{le="750"} 67
+beacon_partial_data_column_sidecar_computation_milliseconds_bucket{le="1000"} 67
+beacon_partial_data_column_sidecar_computation_milliseconds_bucket{le="+Inf"} 67
+beacon_partial_data_column_sidecar_computation_milliseconds_sum 65
+beacon_partial_data_column_sidecar_computation_milliseconds_count 67
+# HELP blob_pruned Number of BlobSidecar files pruned.
+# HELP blob_storage_get_latency Latency of BlobSidecar storage get operations in milliseconds
+# HELP blob_storage_save_latency Latency of BlobSidecar storage save operations in milliseconds
+# HELP blob_written Number of BlobSidecar files written
+bolt_bucket_buckets{bucket="custody",database="boltDB"} 1
+bolt_bucket_depth{bucket="custody",database="boltDB"} 1
+bolt_bucket_inlined_buckets{bucket="custody",database="boltDB"} 1
+bolt_bucket_inlined_buckets_in_use_bytes{bucket="custody",database="boltDB"} 98
+bolt_bucket_keys{bucket="custody",database="boltDB"} 2
+bolt_bucket_logical_branch_pages{bucket="custody",database="boltDB"} 0
+bolt_bucket_logical_leaf_pages{bucket="custody",database="boltDB"} 0
+bolt_bucket_physical_branch_overflow_pages{bucket="custody",database="boltDB"} 0
+bolt_bucket_physical_branch_pages_allocated_bytes{bucket="custody",database="boltDB"} 0
+bolt_bucket_physical_branch_pages_in_use_bytes{bucket="custody",database="boltDB"} 0
+bolt_bucket_physical_leaf_overflow_pages{bucket="custody",database="boltDB"} 0
+bolt_bucket_physical_leaf_pages_allocated_bytes{bucket="custody",database="boltDB"} 0
+bolt_bucket_physical_leaf_pages_in_use_bytes{bucket="custody",database="boltDB"} 0
+# HELP data_column_batch_store_count Number of data columns stored in a batch
+# TYPE data_column_batch_store_count summary
+data_column_batch_store_count_sum 1376
+data_column_batch_store_count_count 816
+# HELP data_column_disk_count Approximate number of data columns in storage
+# TYPE data_column_disk_count gauge
+data_column_disk_count 1376
+# HELP data_column_file_sync_latency Latency of sync operations when saving data columns in milliseconds
+# TYPE data_column_file_sync_latency summary
+data_column_file_sync_latency_sum 5959
+data_column_file_sync_latency_count 816
+# HELP data_column_prune_latency Latency of data column prune operations in milliseconds
+# TYPE data_column_prune_latency summary
+data_column_prune_latency_sum 0
+data_column_prune_latency_count 20
+# HELP data_column_pruned Number of DataColumnSidecar pruned.
+# TYPE data_column_pruned counter
+data_column_pruned 0
+# HELP data_column_storage_get_latency Latency of DataColumnSidecar storage get operations in milliseconds
+# TYPE data_column_storage_get_latency histogram
+data_column_storage_get_latency_bucket{le="3"} 182
+data_column_storage_get_latency_bucket{le="5"} 188
+data_column_storage_get_latency_bucket{le="7"} 193
+data_column_storage_get_latency_bucket{le="9"} 195
+data_column_storage_get_latency_bucket{le="11"} 196
+data_column_storage_get_latency_bucket{le="13"} 196
+data_column_storage_get_latency_bucket{le="+Inf"} 199
+data_column_storage_get_latency_sum 215
+data_column_storage_get_latency_count 199
+# HELP data_column_storage_save_latency Latency of DataColumnSidecar storage save operations in milliseconds
+# TYPE data_column_storage_save_latency histogram
+data_column_storage_save_latency_bucket{le="10"} 75
+data_column_storage_save_latency_bucket{le="20"} 115
+data_column_storage_save_latency_bucket{le="30"} 148
+data_column_storage_save_latency_bucket{le="50"} 221
+data_column_storage_save_latency_bucket{le="100"} 369
+data_column_storage_save_latency_bucket{le="200"} 521
+data_column_storage_save_latency_bucket{le="500"} 621
+data_column_storage_save_latency_bucket{le="+Inf"} 642
+data_column_storage_save_latency_sum 82764
+data_column_storage_save_latency_count 642
+# HELP data_column_verification_proposer_signature_cache DataColumnSidecar proposer signature cache result.
+# TYPE data_column_verification_proposer_signature_cache counter
+data_column_verification_proposer_signature_cache{result="hit-valid"} 416
+data_column_verification_proposer_signature_cache{result="miss"} 67
+# HELP data_column_written Number of DataColumnSidecar written
+# TYPE data_column_written counter
+data_column_written 1376
+# HELP data_columns_recovered_from_el_attempts Count the number of data columns recovery attempts from the execution layer.
+# TYPE data_columns_recovered_from_el_attempts counter
+data_columns_recovered_from_el_attempts 67
+# HELP data_columns_recovered_from_el_total Count the number of times data columns have been recovered from the execution layer.
+# TYPE data_columns_recovered_from_el_total counter
+data_columns_recovered_from_el_total 0
+# HELP gossip_blob_sidecar_arrival_milliseconds Time for gossiped blob sidecars to arrive
+# TYPE gossip_blob_sidecar_arrival_milliseconds summary
+gossip_blob_sidecar_arrival_milliseconds_sum 0
+gossip_blob_sidecar_arrival_milliseconds_count 0
+# HELP gossip_blob_sidecar_verification_milliseconds Time to verify gossiped blob sidecars
+# TYPE gossip_blob_sidecar_verification_milliseconds summary
+gossip_blob_sidecar_verification_milliseconds_sum 0
+gossip_blob_sidecar_verification_milliseconds_count 0
+# HELP gossip_data_column_sidecar_arrival_milliseconds Time for gossiped data column sidecars to arrive
+# TYPE gossip_data_column_sidecar_arrival_milliseconds summary
+gossip_data_column_sidecar_arrival_milliseconds_sum 568397
+gossip_data_column_sidecar_arrival_milliseconds_count 374
+# HELP gossip_ignored_pre_justified_data_column_total Count of data column sidecars ignored because their canonical parent is before the justified checkpoint.
+# TYPE gossip_ignored_pre_justified_data_column_total counter
+gossip_ignored_pre_justified_data_column_total 0
+# HELP gossip_missing_parent_blob_sidecar_total The number of blob sidecars that were dropped due to missing parent block
+# TYPE gossip_missing_parent_blob_sidecar_total counter
+gossip_missing_parent_blob_sidecar_total 0
+# HELP gossip_missing_parent_data_column_sidecar_total The number of data column sidecars that were ignored because their parent block is unknown
+# TYPE gossip_missing_parent_data_column_sidecar_total counter
+gossip_missing_parent_data_column_sidecar_total 0
+gossipsub_mesh_peer_counts{supports_partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 5
+gossipsub_mesh_peer_counts{supports_partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 5
+gossipsub_mesh_peer_counts{supports_partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 5
+gossipsub_mesh_peer_counts{supports_partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 3
+gossipsub_mesh_peer_counts{supports_partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 4
+gossipsub_mesh_peer_counts{supports_partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 3
+gossipsub_mesh_peer_counts{supports_partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 5
+gossipsub_mesh_peer_counts{supports_partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 5
+gossipsub_mesh_peer_counts{supports_partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 1
+gossipsub_mesh_peer_counts{supports_partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 1
+gossipsub_mesh_peer_counts{supports_partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 1
+gossipsub_mesh_peer_counts{supports_partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 4
+gossipsub_mesh_peer_counts{supports_partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 2
+gossipsub_mesh_peer_counts{supports_partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 3
+gossipsub_mesh_peer_counts{supports_partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 1
+gossipsub_mesh_peer_counts{supports_partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 2
+gossipsub_topic_msg_sent_bytes{partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 3.806661e+06
+gossipsub_topic_msg_sent_bytes{partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 3.289285e+06
+gossipsub_topic_msg_sent_bytes{partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 3.357778e+06
+gossipsub_topic_msg_sent_bytes{partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 1.830296e+06
+gossipsub_topic_msg_sent_bytes{partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 2.334661e+06
+gossipsub_topic_msg_sent_bytes{partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 1.804902e+06
+gossipsub_topic_msg_sent_bytes{partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 3.535727e+06
+gossipsub_topic_msg_sent_bytes{partial="false",topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 4.273954e+06
+gossipsub_topic_msg_sent_bytes{partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 554992
+gossipsub_topic_msg_sent_bytes{partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 501606
+gossipsub_topic_msg_sent_bytes{partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 538733
+gossipsub_topic_msg_sent_bytes{partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 351397
+gossipsub_topic_msg_sent_bytes{partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 528701
+gossipsub_topic_msg_sent_bytes{partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 365938
+gossipsub_topic_msg_sent_bytes{partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 670986
+gossipsub_topic_msg_sent_bytes{partial="true",topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 378592
+libp2p_rcmgr_streams{dir="inbound",protocol="/eth2/beacon_chain/req/data_column_sidecars_by_root/1/ssz_snappy",scope="protocol"} 0
+libp2p_rcmgr_streams{dir="outbound",protocol="/eth2/beacon_chain/req/data_column_sidecars_by_range/1/ssz_snappy",scope="protocol"} 0
+libp2p_rcmgr_streams{dir="outbound",protocol="/eth2/beacon_chain/req/data_column_sidecars_by_root/1/ssz_snappy",scope="protocol"} 0
+# HELP p2p_blob_sidecar_committee_attempted_broadcasts The number of blob sidecar message broadcast attempts.
+# TYPE p2p_blob_sidecar_committee_attempted_broadcasts counter
+p2p_blob_sidecar_committee_attempted_broadcasts 0
+# HELP p2p_blob_sidecar_committee_broadcasts The number of blob sidecar messages that were broadcast with no peer on.
+# TYPE p2p_blob_sidecar_committee_broadcasts counter
+p2p_blob_sidecar_committee_broadcasts 0
+# HELP p2p_data_column_sidecar_attempted_broadcasts The number of data column sidecar message broadcast attempts.
+# TYPE p2p_data_column_sidecar_attempted_broadcasts counter
+p2p_data_column_sidecar_attempted_broadcasts 256
+# HELP p2p_data_column_sidecar_broadcasts The number of data column sidecar messages that were broadcasted.
+# TYPE p2p_data_column_sidecar_broadcasts counter
+p2p_data_column_sidecar_broadcasts 256
+p2p_message_ignored_validation_total{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 14
+p2p_message_ignored_validation_total{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 20
+p2p_message_ignored_validation_total{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 13
+p2p_message_ignored_validation_total{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 16
+p2p_message_ignored_validation_total{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 12
+p2p_message_ignored_validation_total{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 16
+p2p_message_ignored_validation_total{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 17
+p2p_message_ignored_validation_total{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 15
+p2p_message_received_total{topic="/eth2/beacon_chain/req/data_column_sidecars_by_root/1/ssz_snappy"} 6
+p2p_message_received_total{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 81
+p2p_message_received_total{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 87
+p2p_message_received_total{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 80
+p2p_message_received_total{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 83
+p2p_message_received_total{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 79
+p2p_message_received_total{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 83
+p2p_message_received_total{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 84
+p2p_message_received_total{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 82
+# HELP p2p_partial_data_column_broadcasts The number of partial data column messages that were broadcasted.
+# TYPE p2p_partial_data_column_broadcasts counter
+p2p_partial_data_column_broadcasts 0
+p2p_pubsub_deliver_total{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 47
+p2p_pubsub_deliver_total{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 40
+p2p_pubsub_deliver_total{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 51
+p2p_pubsub_deliver_total{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 50
+p2p_pubsub_deliver_total{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 59
+p2p_pubsub_deliver_total{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 48
+p2p_pubsub_deliver_total{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 45
+p2p_pubsub_deliver_total{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 34
+p2p_pubsub_duplicate_total{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 197
+p2p_pubsub_duplicate_total{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 185
+p2p_pubsub_duplicate_total{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 199
+p2p_pubsub_duplicate_total{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 130
+p2p_pubsub_duplicate_total{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 151
+p2p_pubsub_duplicate_total{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 158
+p2p_pubsub_duplicate_total{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 184
+p2p_pubsub_duplicate_total{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 199
+p2p_pubsub_graft_total{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 53
+p2p_pubsub_graft_total{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 58
+p2p_pubsub_graft_total{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 59
+p2p_pubsub_graft_total{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 66
+p2p_pubsub_graft_total{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 52
+p2p_pubsub_graft_total{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 51
+p2p_pubsub_graft_total{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 58
+p2p_pubsub_graft_total{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 56
+p2p_pubsub_prune_total{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 37
+p2p_pubsub_prune_total{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 40
+p2p_pubsub_prune_total{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 40
+p2p_pubsub_prune_total{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 46
+p2p_pubsub_prune_total{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 29
+p2p_pubsub_prune_total{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 39
+p2p_pubsub_prune_total{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 41
+p2p_pubsub_prune_total{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 38
+p2p_pubsub_reject_total{reason="validation ignored",topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 14
+p2p_pubsub_reject_total{reason="validation ignored",topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 20
+p2p_pubsub_reject_total{reason="validation ignored",topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 13
+p2p_pubsub_reject_total{reason="validation ignored",topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 16
+p2p_pubsub_reject_total{reason="validation ignored",topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 12
+p2p_pubsub_reject_total{reason="validation ignored",topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 16
+p2p_pubsub_reject_total{reason="validation ignored",topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 17
+p2p_pubsub_reject_total{reason="validation ignored",topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 15
+p2p_pubsub_rpc_sent_pub_total{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 1410
+p2p_pubsub_rpc_sent_pub_total{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 1247
+p2p_pubsub_rpc_sent_pub_total{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 1194
+p2p_pubsub_rpc_sent_pub_total{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 1245
+p2p_pubsub_rpc_sent_pub_total{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 1145
+p2p_pubsub_rpc_sent_pub_total{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 1193
+p2p_pubsub_rpc_sent_pub_total{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 1404
+p2p_pubsub_rpc_sent_pub_total{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 1330
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_1/ssz_snappy"} 0
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_102/ssz_snappy"} 0
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 1
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 1
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_117/ssz_snappy"} 0
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 1
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_17/ssz_snappy"} 0
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 1
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 1
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_42/ssz_snappy"} 0
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 1
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 1
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_75/ssz_snappy"} 0
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_87/ssz_snappy"} 0
+p2p_pubsub_topic_active{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 1
+p2p_pubsub_validate_total{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 61
+p2p_pubsub_validate_total{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 60
+p2p_pubsub_validate_total{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 64
+p2p_pubsub_validate_total{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 66
+p2p_pubsub_validate_total{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 71
+p2p_pubsub_validate_total{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 64
+p2p_pubsub_validate_total{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 62
+p2p_pubsub_validate_total{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 49
+p2p_subscribed_topic_peer_total{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 25
+p2p_subscribed_topic_peer_total{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 25
+p2p_subscribed_topic_peer_total{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 27
+p2p_subscribed_topic_peer_total{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 24
+p2p_subscribed_topic_peer_total{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 25
+p2p_subscribed_topic_peer_total{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 24
+p2p_subscribed_topic_peer_total{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 25
+p2p_subscribed_topic_peer_total{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_0"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_1"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_10"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_11"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_12"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_13"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_14"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_15"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_16"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_17"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_18"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_19"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_2"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_20"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_3"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_4"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_5"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_6"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_7"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_8"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/blob_sidecar_9"} 0
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_0/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_1/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_10/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_100/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_101/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_102/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_103/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_104/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_105/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_106/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_107/ssz_snappy"} 28
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_108/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_109/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_11/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_110/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_111/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_112/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_113/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_114/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_115/ssz_snappy"} 23
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_116/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_117/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_118/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_119/ssz_snappy"} 28
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_12/ssz_snappy"} 28
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_120/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_121/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_122/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_123/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_124/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_125/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_126/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_127/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_13/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_14/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_15/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_16/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_17/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_18/ssz_snappy"} 28
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_19/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_2/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_20/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_21/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_22/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_23/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_24/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_25/ssz_snappy"} 28
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_26/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_27/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_28/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_29/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_3/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_30/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_31/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_32/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_33/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_34/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_35/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_36/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_37/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_38/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_39/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_4/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_40/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_41/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_42/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_43/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_44/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_45/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_46/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_47/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_48/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_49/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_5/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_50/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_51/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_52/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_53/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_54/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_55/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_56/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_57/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_58/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_59/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_6/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_60/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_61/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_62/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_63/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_64/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_65/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_66/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_67/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_68/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_69/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_7/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_70/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_71/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_72/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_73/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_74/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_75/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_76/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_77/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_78/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_79/ssz_snappy"} 23
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_8/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_80/ssz_snappy"} 23
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_81/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_82/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_83/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_84/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_85/ssz_snappy"} 23
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_86/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_87/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_88/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_89/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_9/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_90/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_91/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_92/ssz_snappy"} 23
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_93/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_94/ssz_snappy"} 24
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_95/ssz_snappy"} 25
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_96/ssz_snappy"} 26
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_97/ssz_snappy"} 27
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_98/ssz_snappy"} 23
+p2p_topic_peer_count{topic="/eth2/c6ecb76c/data_column_sidecar_99/ssz_snappy"} 24
+# HELP rpc_data_columns_by_range_response_latency_milliseconds Captures total time to respond to rpc DataColumnsByRange requests in a milliseconds distribution
+# TYPE rpc_data_columns_by_range_response_latency_milliseconds histogram
+rpc_data_columns_by_range_response_latency_milliseconds_bucket{le="5"} 0
+rpc_data_columns_by_range_response_latency_milliseconds_bucket{le="10"} 0
+rpc_data_columns_by_range_response_latency_milliseconds_bucket{le="50"} 0
+rpc_data_columns_by_range_response_latency_milliseconds_bucket{le="100"} 0
+rpc_data_columns_by_range_response_latency_milliseconds_bucket{le="150"} 0
+rpc_data_columns_by_range_response_latency_milliseconds_bucket{le="250"} 0
+rpc_data_columns_by_range_response_latency_milliseconds_bucket{le="500"} 0
+rpc_data_columns_by_range_response_latency_milliseconds_bucket{le="1000"} 0
+rpc_data_columns_by_range_response_latency_milliseconds_bucket{le="2000"} 0
+rpc_data_columns_by_range_response_latency_milliseconds_bucket{le="+Inf"} 0
+rpc_data_columns_by_range_response_latency_milliseconds_sum 0
+rpc_data_columns_by_range_response_latency_milliseconds_count 0
