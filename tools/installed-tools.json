@@ -1,0 +1,82 @@
+{
+  "tools": [
+    {
+      "name": "kind.exe",
+      "version": "v0.33.0",
+      "url": "https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-windows-amd64",
+      "filename": "kind-windows-amd64",
+      "algorithm": "sha256",
+      "expected": "4b22adaa135368c5a465d56bbd8e520cbea87272a06ca00b6078e7b81515c9fc",
+      "installed": "tools\\bin\\kind.exe",
+      "sha256": "4b22adaa135368c5a465d56bbd8e520cbea87272a06ca00b6078e7b81515c9fc",
+      "verified": true
+    },
+    {
+      "name": "gh.exe",
+      "version": "v2.103.3",
+      "url": "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_windows_amd64.zip",
+      "filename": "gh_2.103.3_windows_amd64.zip",
+      "algorithm": "sha256",
+      "expected": "98d0cfa794721665d7973dd728c78aff7bd836d58f10f6d7a03568eccb0a22e0",
+      "installed": "tools\\bin\\gh.exe",
+      "sha256": "d303d8ac3f5e9438bf7c977b64dd6425513eae46218f8881d30694f28c1d0dfd",
+      "verified": true
+    },
+    {
+      "name": "kurtosis.exe",
+      "version": "1.22.2",
+      "url": "https://github.com/kurtosis-tech/kurtosis-cli-release-artifacts/releases/download/1.22.2/kurtosis-cli_1.22.2_windows_amd64.tar.gz",
+      "filename": "kurtosis-cli_1.22.2_windows_amd64.tar.gz",
+      "algorithm": "sha256",
+      "expected": "7192c55499da877cf16baddb8f96aabf7f5064a5bd32f4bb5132bf7c1d994691",
+      "installed": "tools\\bin\\kurtosis.exe",
+      "sha256": "9f337a9ff4204f28bef7bff98421d4aafd232b9968fc5319389faca73a9d12e0",
+      "verified": true
+    },
+    {
+      "name": "kubectl.exe",
+      "version": "v1.37.2",
+      "url": "https://dl.k8s.io/release/v1.37.2/bin/windows/amd64/kubectl.exe",
+      "filename": "kubectl-v1.37.2.exe",
+      "algorithm": "sha256",
+      "expected": "1691938f7de0e931969f9968c3601cf32d6b0d573573afb4ce471f3d28f51984",
+      "installed": "tools\\bin\\kubectl.exe",
+      "sha256": "1691938f7de0e931969f9968c3601cf32d6b0d573573afb4ce471f3d28f51984",
+      "verified": true
+    },
+    {
+      "name": "beacon-chain.exe",
+      "version": "v7.3.1",
+      "url": "https://github.com/OffchainLabs/prysm/releases/download/v7.3.1/beacon-chain-v7.3.1-windows-amd64.exe",
+      "filename": "beacon-chain-v7.3.1-windows-amd64.exe",
+      "algorithm": "sha256",
+      "expected": "8acf72ed74f5ec172bd27c1b809ff2604ebca698cdb8540cba13d70c31329d4b",
+      "installed": "tools\\bin\\beacon-chain.exe",
+      "sha256": "8acf72ed74f5ec172bd27c1b809ff2604ebca698cdb8540cba13d70c31329d4b",
+      "verified": true
+    },
+    {
+      "name": "go",
+      "version": "go1.27.3",
+      "url": "https://go.dev/dl/go1.27.3.windows-amd64.zip",
+      "filename": "go1.27.3.windows-amd64.zip",
+      "algorithm": "sha256",
+      "expected": "f26081f438319757f8a1b46d7d0b2c5ec7583d4038e485e0aa725cfde7885fff",
+      "installed": "tools\\go\\bin\\go.exe",
+      "sha256": "83b7ba66215e696414fa49462d0db2da4f4cf15c7bebd42f0b189fa04866999d",
+      "verified": true
+    },
+    {
+      "name": "geth.exe",
+      "version": "v1.17.10",
+      "url": "https://gethstore.blob.core.windows.net/builds/geth-windows-amd64-1.17.10-1df30b18.zip",
+      "filename": "geth-windows-amd64-1.17.10-1df30b18.zip",
+      "algorithm": "md5",
+      "expected": "c21c03479ae2979b698785b3da517868",
+      "installed": "tools\\bin\\geth.exe",
+      "sha256": "42098940cfdd611616a8d7e8b59fec5ec904e4698531586b968f10d2d6ec6cbf",
+      "verified": true
+    }
+  ],
+  "errors": []
+}

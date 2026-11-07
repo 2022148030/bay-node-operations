@@ -1,0 +1,18 @@
+# Local installations, caches, node data, and private configuration
+tools/bin/
+tools/downloads/
+tools/go/
+.local/
+data/
+logs/
+tmp/
+.env
+.env.*
+!.env.example
+*.jwt
+*.key
+*.pem
+secrets/
+keystore/
+# Supplied course material is not published with the portfolio
+*.pdf
