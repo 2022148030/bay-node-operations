@@ -1,0 +1,1949 @@
+[
+  {
+    "utc": "2026-11-07T14:28:35.067724+00:00",
+    "elapsed_seconds": 0.0,
+    "phase": "el_only",
+    "el": {
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "cl": null,
+    "data_bytes": 0
+  },
+  {
+    "utc": "2026-11-07T14:29:04.911783+00:00",
+    "elapsed_seconds": 30.1,
+    "phase": "el_only",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x5",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": null,
+    "data_bytes": 230893
+  },
+  {
+    "utc": "2026-11-07T14:29:34.786022+00:00",
+    "elapsed_seconds": 60.1,
+    "phase": "el_only",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x7",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": null,
+    "data_bytes": 301183
+  },
+  {
+    "utc": "2026-11-07T14:30:04.687173+00:00",
+    "elapsed_seconds": 90.2,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x7",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "peer_count": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    },
+    "data_bytes": 356735
+  },
+  {
+    "utc": "2026-11-07T14:30:34.573820+00:00",
+    "elapsed_seconds": 120.3,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x7",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "peer_count": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    },
+    "data_bytes": 8827076
+  },
+  {
+    "utc": "2026-11-07T14:31:04.539614+00:00",
+    "elapsed_seconds": 150.5,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x6",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "peer_count": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    },
+    "data_bytes": 8884404
+  },
+  {
+    "utc": "2026-11-07T14:31:34.500049+00:00",
+    "elapsed_seconds": 180.6,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x7",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "peer_count": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    },
+    "data_bytes": 8945066
+  },
+  {
+    "utc": "2026-11-07T14:32:04.444709+00:00",
+    "elapsed_seconds": 210.8,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x7",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "peer_count": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    },
+    "data_bytes": 9002124
+  },
+  {
+    "utc": "2026-11-07T14:32:34.315119+00:00",
+    "elapsed_seconds": 240.8,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "peer_count": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    },
+    "data_bytes": 239698737
+  },
+  {
+    "utc": "2026-11-07T14:33:04.188500+00:00",
+    "elapsed_seconds": 270.9,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "peer_count": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    },
+    "data_bytes": 239751537
+  },
+  {
+    "utc": "2026-11-07T14:33:34.075680+00:00",
+    "elapsed_seconds": 301.0,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "peer_count": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    },
+    "data_bytes": 239810969
+  },
+  {
+    "utc": "2026-11-07T14:34:02.950818+00:00",
+    "elapsed_seconds": 330.1,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "peer_count": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    },
+    "data_bytes": 239856042
+  },
+  {
+    "utc": "2026-11-07T14:34:32.831095+00:00",
+    "elapsed_seconds": 360.1,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320640",
+        "sync_distance": "82",
+        "is_syncing": true,
+        "is_optimistic": false,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "11",
+        "connecting": "0",
+        "connected": "0",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 481054181
+  },
+  {
+    "utc": "2026-11-07T14:35:02.805500+00:00",
+    "elapsed_seconds": 390.3,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320642",
+        "sync_distance": "83",
+        "is_syncing": true,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "38",
+        "connecting": "0",
+        "connected": "13",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 490660226
+  },
+  {
+    "utc": "2026-11-07T14:35:32.820515+00:00",
+    "elapsed_seconds": 420.5,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320671",
+        "sync_distance": "56",
+        "is_syncing": true,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "64",
+        "connecting": "0",
+        "connected": "17",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 498132358
+  },
+  {
+    "utc": "2026-11-07T14:36:02.977133+00:00",
+    "elapsed_seconds": 450.9,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320729",
+        "sync_distance": "1",
+        "is_syncing": true,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "76",
+        "connecting": "1",
+        "connected": "18",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 499948637
+  },
+  {
+    "utc": "2026-11-07T14:36:32.278163+00:00",
+    "elapsed_seconds": 480.4,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320732",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "83",
+        "connecting": "0",
+        "connected": "22",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 579908625
+  },
+  {
+    "utc": "2026-11-07T14:37:02.068310+00:00",
+    "elapsed_seconds": 510.3,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320734",
+        "sync_distance": "1",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "90",
+        "connecting": "1",
+        "connected": "30",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 734248239
+  },
+  {
+    "utc": "2026-11-07T14:37:31.952513+00:00",
+    "elapsed_seconds": 540.4,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320736",
+        "sync_distance": "1",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "97",
+        "connecting": "0",
+        "connected": "35",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 818571368
+  },
+  {
+    "utc": "2026-11-07T14:38:02.116425+00:00",
+    "elapsed_seconds": 570.8,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320739",
+        "sync_distance": "1",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "109",
+        "connecting": "0",
+        "connected": "36",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 891265982
+  },
+  {
+    "utc": "2026-11-07T14:38:31.223535+00:00",
+    "elapsed_seconds": 600.1,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320742",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "117",
+        "connecting": "0",
+        "connected": "35",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1072776923
+  },
+  {
+    "utc": "2026-11-07T14:39:01.134789+00:00",
+    "elapsed_seconds": 630.2,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x6",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320742",
+        "sync_distance": "3",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "128",
+        "connecting": "0",
+        "connected": "37",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1088638098
+  },
+  {
+    "utc": "2026-11-07T14:39:30.982115+00:00",
+    "elapsed_seconds": 660.3,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x7",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320747",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "144",
+        "connecting": "1",
+        "connected": "38",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1181643069
+  },
+  {
+    "utc": "2026-11-07T14:40:00.920355+00:00",
+    "elapsed_seconds": 690.4,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x4",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320749",
+        "sync_distance": "1",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "151",
+        "connecting": "0",
+        "connected": "40",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1263930825
+  },
+  {
+    "utc": "2026-11-07T14:40:30.364929+00:00",
+    "elapsed_seconds": 720.0,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x3",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320752",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "152",
+        "connecting": "0",
+        "connected": "40",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1340483337
+  },
+  {
+    "utc": "2026-11-07T14:41:00.296742+00:00",
+    "elapsed_seconds": 750.2,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x6",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320754",
+        "sync_distance": "1",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "163",
+        "connecting": "0",
+        "connected": "39",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1371859975
+  },
+  {
+    "utc": "2026-11-07T14:41:30.802733+00:00",
+    "elapsed_seconds": 780.9,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x3",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320757",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "167",
+        "connecting": "0",
+        "connected": "38",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1480544771
+  },
+  {
+    "utc": "2026-11-07T14:41:59.791113+00:00",
+    "elapsed_seconds": 810.1,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x4",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320759",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "173",
+        "connecting": "0",
+        "connected": "38",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1550086345
+  },
+  {
+    "utc": "2026-11-07T14:42:29.928438+00:00",
+    "elapsed_seconds": 840.4,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x3",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320762",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "177",
+        "connecting": "0",
+        "connected": "37",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1673503341
+  },
+  {
+    "utc": "2026-11-07T14:43:00.128344+00:00",
+    "elapsed_seconds": 870.8,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x4",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320764",
+        "sync_distance": "1",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "181",
+        "connecting": "0",
+        "connected": "37",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1640932112
+  },
+  {
+    "utc": "2026-11-07T14:43:29.986698+00:00",
+    "elapsed_seconds": 900.8,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x4",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320767",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "184",
+        "connecting": "0",
+        "connected": "39",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1532824266
+  },
+  {
+    "utc": "2026-11-07T14:43:59.381016+00:00",
+    "elapsed_seconds": 930.4,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x5",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320769",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "188",
+        "connecting": "0",
+        "connected": "38",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1641520872
+  },
+  {
+    "utc": "2026-11-07T14:44:29.112300+00:00",
+    "elapsed_seconds": 960.3,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x5",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320772",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "192",
+        "connecting": "0",
+        "connected": "39",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1749704884
+  },
+  {
+    "utc": "2026-11-07T14:44:59.097606+00:00",
+    "elapsed_seconds": 990.5,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x5",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320774",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "195",
+        "connecting": "0",
+        "connected": "38",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1867336280
+  },
+  {
+    "utc": "2026-11-07T14:45:29.307528+00:00",
+    "elapsed_seconds": 1020.9,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x6",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320777",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "195",
+        "connecting": "0",
+        "connected": "40",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1793045565
+  },
+  {
+    "utc": "2026-11-07T14:45:58.940314+00:00",
+    "elapsed_seconds": 1050.8,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x8",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320779",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "198",
+        "connecting": "1",
+        "connected": "39",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 1908137316
+  },
+  {
+    "utc": "2026-11-07T14:46:28.612382+00:00",
+    "elapsed_seconds": 1080.6,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x7",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320781",
+        "sync_distance": "1",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "200",
+        "connecting": "0",
+        "connected": "40",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 2031239347
+  },
+  {
+    "utc": "2026-11-07T14:46:58.236278+00:00",
+    "elapsed_seconds": 1110.4,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x7",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320783",
+        "sync_distance": "1",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "200",
+        "connecting": "0",
+        "connected": "40",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 2161029687
+  },
+  {
+    "utc": "2026-11-07T14:47:27.858364+00:00",
+    "elapsed_seconds": 1140.2,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x5",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320786",
+        "sync_distance": "1",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "201",
+        "connecting": "0",
+        "connected": "40",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 2284943244
+  },
+  {
+    "utc": "2026-11-07T14:47:58.318951+00:00",
+    "elapsed_seconds": 1170.9,
+    "phase": "el_cl",
+    "el": {
+      "web3_clientVersion": "Geth/v1.17.10-stable-1df30b18/linux-amd64/go1.27.3",
+      "net_version": "560048",
+      "eth_chainId": "0x88bb0",
+      "net_peerCount": "0x5",
+      "eth_syncing": {
+        "currentBlock": "0x0",
+        "healedBytecodeBytes": "0x0",
+        "healedBytecodes": "0x0",
+        "healedTrienodeBytes": "0x0",
+        "healedTrienodes": "0x0",
+        "healingBytecode": "0x0",
+        "healingTrienodes": "0x0",
+        "highestBlock": "0x0",
+        "startingBlock": "0x0",
+        "stateIndexRemaining": "0x0",
+        "syncedAccessLists": "0x0",
+        "syncedAccountBytes": "0x0",
+        "syncedAccounts": "0x0",
+        "syncedBytecodeBytes": "0x0",
+        "syncedBytecodes": "0x0",
+        "syncedStorage": "0x0",
+        "syncedStorageBytes": "0x0",
+        "totalAccessLists": "0x0",
+        "trieGenProgress": "0x0",
+        "trienodeIndexRemaining": "0x0",
+        "txIndexFinishedBlocks": "0x0",
+        "txIndexRemainingBlocks": "0x1"
+      },
+      "eth_blockNumber": "0x0"
+    },
+    "cl": {
+      "syncing": {
+        "head_slot": "4320789",
+        "sync_distance": "0",
+        "is_syncing": false,
+        "is_optimistic": true,
+        "el_offline": false
+      },
+      "peer_count": {
+        "disconnected": "201",
+        "connecting": "0",
+        "connected": "40",
+        "disconnecting": "0"
+      }
+    },
+    "data_bytes": 2325600676
+  }
+]

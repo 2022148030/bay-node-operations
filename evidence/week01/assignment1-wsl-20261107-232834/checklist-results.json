@@ -1,0 +1,140 @@
+{
+  "run_id": "assignment1-wsl-20261107-232834",
+  "manifest": {
+    "run_id": "assignment1-wsl-20261107-232834",
+    "started_utc": "2026-11-07T14:28:34.187038+00:00",
+    "planned_seconds": 1200,
+    "solo_seconds": 90,
+    "environment": "WSL2 Ubuntu",
+    "pids": {
+      "geth": 3443,
+      "prysm": 3775
+    },
+    "shutdown": {
+      "geth": {
+        "signal": "SIGINT",
+        "returncode": 0
+      },
+      "prysm": {
+        "signal": "SIGINT",
+        "returncode": 0
+      }
+    },
+    "checkpoint": "https://hoodi.checkpoint.sigp.io",
+    "prysm_started_utc": "2026-11-07T14:30:04.666038+00:00",
+    "prysm_start_elapsed_seconds": 90.2,
+    "observed_seconds": 1200.4,
+    "observation_ended_utc": "2026-11-07T14:48:27.592712+00:00",
+    "stop_reason": "time_limit",
+    "stopped_utc": "2026-11-07T14:49:19.831490+00:00",
+    "data_bytes": {
+      "geth": 1569517058,
+      "prysm": 877180540
+    },
+    "du": "1.5G\t${PROJECT_ROOT}/data/hoodi/assignment1-wsl-20261107-232834/geth\n837M\t${PROJECT_ROOT}/data/hoodi/assignment1-wsl-20261107-232834/prysm\n"
+  },
+  "prerequisites_ready": true,
+  "kind_deleted": true,
+  "el_only_sample_count": 3,
+  "el_only_block_numbers": [
+    "0x0",
+    "0x0"
+  ],
+  "beacon_warning_count_total": 2,
+  "el_only_warning_count": 1,
+  "engine_methods": [
+    "engine_forkchoiceUpdatedV3",
+    "engine_newPayloadV4"
+  ],
+  "custody_fields": {
+    "custody_group_count": "4"
+  },
+  "checkpoint_verified_beaconchain": false,
+  "checkpoint_alternate": {
+    "slot": "4320640",
+    "local_state_root": "0xab31c558cd670ac2b8936b220804ad7bd411352406f38fedaafdd5a6128ce27a",
+    "sources": [
+      {
+        "url": "https://dora.hoodi.ethpandaops.io/api/v1/slot/4320640",
+        "http_status": 200,
+        "error": null,
+        "state_roots": [
+          "0xab31c558cd670ac2b8936b220804ad7bd411352406f38fedaafdd5a6128ce27a"
+        ],
+        "match": true,
+        "html_state_root_match": false
+      },
+      {
+        "url": "https://dora.hoodi.ethpandaops.io/slot/4320640",
+        "http_status": 200,
+        "error": null,
+        "state_roots": [],
+        "match": true,
+        "html_state_root_match": true
+      },
+      {
+        "url": "https://light-hoodi.beaconcha.in/slot/4320640",
+        "http_status": 403,
+        "error": null,
+        "state_roots": [],
+        "match": false,
+        "html_state_root_match": false
+      },
+      {
+        "url": "https://hoodi.beaconstate.ethstaker.cc/eth/v1/beacon/headers/4320640",
+        "http_status": 404,
+        "error": null,
+        "state_roots": [],
+        "match": false,
+        "html_state_root_match": false
+      },
+      {
+        "url": "https://hoodi.beaconstate.ethstaker.cc/eth/v2/beacon/blocks/4320640",
+        "http_status": 200,
+        "error": null,
+        "state_roots": [
+          "0xab31c558cd670ac2b8936b220804ad7bd411352406f38fedaafdd5a6128ce27a",
+          "0x8ebda8c77da2097c0135e79564a70ba6dd85b2ef4c65a6243406a199e5de6de4"
+        ],
+        "match": true,
+        "html_state_root_match": false
+      }
+    ],
+    "verified": true,
+    "note": "Alternative sources; not the assigned hoodi.beaconcha.in page"
+  },
+  "jwt_http_status": {
+    "missing": 401,
+    "wrong_secret": 401,
+    "correct_secret": 200
+  },
+  "last_sample": {
+    "utc": "2026-11-07T14:47:58.318951+00:00",
+    "elapsed_seconds": 1170.9,
+    "el_peers": 5,
+    "cl_peers": 40,
+    "el_block": 0,
+    "el_sync_current": 0,
+    "el_sync_target": 0,
+    "synced_accounts": 0,
+    "synced_account_bytes": 0,
+    "cl_head_slot": 4320789,
+    "cl_sync_distance": 0,
+    "cl_is_syncing": false,
+    "cl_is_optimistic": true,
+    "el_offline": false,
+    "data_bytes": 2325600676,
+    "free_bytes": null,
+    "phase": "el_cl"
+  },
+  "last_header_progress": {
+    "t": "2026-11-07T23:48:30.323752655+09:00",
+    "lvl": "info",
+    "msg": "Syncing beacon headers",
+    "downloaded": 2448384,
+    "left": 1520638,
+    "eta": "7m39.567s"
+  },
+  "last_state_progress": null,
+  "last_chain_progress": null
+}

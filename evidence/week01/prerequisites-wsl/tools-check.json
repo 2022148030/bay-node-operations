@@ -1,0 +1,99 @@
+[
+  {
+    "command": [
+      "kind",
+      "get",
+      "clusters"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "No kind clusters found.\n"
+  },
+  {
+    "command": [
+      "docker",
+      "run",
+      "--rm",
+      "hello-world"
+    ],
+    "returncode": 0,
+    "stdout": "\nHello from Docker!\nThis message shows that your installation appears to be working correctly.\n\nTo generate this message, Docker took the following steps:\n 1. The Docker client contacted the Docker daemon.\n 2. The Docker daemon pulled the \"hello-world\" image from the Docker Hub.\n    (amd64)\n 3. The Docker daemon created a new container from that image which runs the\n    executable that produces the output you are currently reading.\n 4. The Docker daemon streamed that output to the Docker client, which sent it\n    to your terminal.\n\nTo try something more ambitious, you can run an Ubuntu container with:\n $ docker run -it ubuntu bash\n\nShare images, automate workflows, and more with a free Docker ID:\n https://hub.docker.com/\n\nFor more examples and ideas, visit:\n https://docs.docker.com/get-started/\n\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kurtosis",
+      "version"
+    ],
+    "returncode": 0,
+    "stdout": "CLI Version:   1.22.2\n\nTo see the engine version (provided it is running): kurtosis engine status\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kind",
+      "create",
+      "cluster",
+      "--name",
+      "bay",
+      "--kubeconfig",
+      "${PROJECT_ROOT}/.local/kube/kind-bay-config",
+      "--wait",
+      "120s"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Creating cluster \"bay\" ...\n • Ensuring node image (kindest/node:v1.37.0) 🖼️  ...\n ✓ Ensuring node image (kindest/node:v1.37.0) 🖼️\n • Preparing nodes 📦   ...\n ✓ Preparing nodes 📦 \n • Writing configuration 📜  ...\n ✓ Writing configuration 📜\n • Starting control-plane 🕹️  ...\n ✓ Starting control-plane 🕹️\n • Installing CNI 🔌  ...\n ✓ Installing CNI 🔌\n • Installing StorageClass 💾  ...\n ✓ Installing StorageClass 💾\n • Waiting ≤ 2m0s for control-plane = Ready ⏳  ...\n ✓ Waiting ≤ 2m0s for control-plane = Ready ⏳\n • Ready after 16s 💚\nSet kubectl context to \"kind-bay\"\nYou can now use your cluster with:\n\nkubectl cluster-info --context kind-bay --kubeconfig '${PROJECT_ROOT}/.local/kube/kind-bay-config'\n\nNot sure what to do next? 😅  Check out https://kind.sigs.k8s.io/docs/user/quick-start/\n"
+  },
+  {
+    "command": [
+      "kubectl",
+      "--kubeconfig",
+      "${PROJECT_ROOT}/.local/kube/kind-bay-config",
+      "wait",
+      "--for=condition=Ready",
+      "node",
+      "--all",
+      "--timeout=120s"
+    ],
+    "returncode": 0,
+    "stdout": "node/bay-control-plane condition met\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kubectl",
+      "--kubeconfig",
+      "${PROJECT_ROOT}/.local/kube/kind-bay-config",
+      "get",
+      "nodes",
+      "-o",
+      "wide"
+    ],
+    "returncode": 0,
+    "stdout": "NAME                STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION                              CONTAINER-RUNTIME\nbay-control-plane   Ready    control-plane   26s   v1.37.0   [ip-redacted]    <none>        Debian GNU/Linux 13 (trixie)   [ip-redacted]-microsoft-standard-WSL2 (amd64)   containerd://2.3.4\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kind",
+      "delete",
+      "cluster",
+      "--name",
+      "bay"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Deleting cluster \"bay\" ...\nDeleted nodes: [\"bay-control-plane\"]\n"
+  },
+  {
+    "command": [
+      "kind",
+      "get",
+      "clusters"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "No kind clusters found.\n"
+  }
+]

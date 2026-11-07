@@ -1,0 +1,28 @@
+{
+  "slot": "4320640",
+  "local_state_root": "0xab31c558cd670ac2b8936b220804ad7bd411352406f38fedaafdd5a6128ce27a",
+  "sources": [
+    {
+      "url": "https://hoodi.beaconcha.in/api/v1/slot/4320640",
+      "http_status": 401,
+      "error": null,
+      "state_roots": [],
+      "match": false
+    },
+    {
+      "url": "https://hoodi.beaconcha.in/api/v1/block/4320640",
+      "http_status": 401,
+      "error": null,
+      "state_roots": [],
+      "match": false
+    },
+    {
+      "url": "https://hoodi.beaconcha.in/slot/4320640",
+      "http_status": 403,
+      "error": null,
+      "state_roots": [],
+      "match": false
+    }
+  ],
+  "verified": false
+}

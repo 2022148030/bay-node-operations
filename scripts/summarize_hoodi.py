@@ -39,6 +39,9 @@ def scrub(value):
         return [scrub(v) for v in value]
     if isinstance(value, str):
         value = value.replace(str(ROOT), "${PROJECT_ROOT}")
+        if ROOT.drive:
+            linux_root = "/mnt/" + ROOT.drive[0].lower() + ROOT.as_posix()[2:]
+            value = value.replace(linux_root, "${PROJECT_ROOT}")
         value = re.sub(r"\b(?!127\.0\.0\.1\b)(?:\d{1,3}\.){3}\d{1,3}\b", "[ip-redacted]", value)
         value = re.sub(r"\b16Uiu2\w+", "[peer-id-redacted]", value)
     return value
@@ -87,7 +90,7 @@ def select_logs(logs, is_prysm):
     return sorted((scrub(r) for r in result), key=lambda r: r.get("time", r.get("t", "")))
 
 
-def log_image(path, title, logs):
+def log_image(path, title, logs, subtitle="Rendered log excerpts | source: local JSONL logs | addresses redacted"):
     from PIL import Image, ImageDraw, ImageFont
     font = ImageFont.truetype("C:/Windows/Fonts/consola.ttf", 18)
     title_font = ImageFont.truetype("C:/Windows/Fonts/consolab.ttf", 28)
@@ -103,7 +106,7 @@ def log_image(path, title, logs):
     image = Image.new("RGB", (width, height), "#101827")
     draw = ImageDraw.Draw(image)
     draw.text((28, 24), title, font=title_font, fill="#e5edf7")
-    draw.text((28, 68), "Rendered log excerpts | source: local JSONL logs | addresses redacted", font=font, fill="#91a6c1")
+    draw.text((28, 68), subtitle, font=font, fill="#91a6c1")
     for index, line in enumerate(lines):
         draw.text((28, 108 + index * 25), line, font=font, fill="#b8e6cc")
     image.save(path)

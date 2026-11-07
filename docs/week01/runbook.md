@@ -1,6 +1,7 @@
 # 1주차 Hoodi 관찰 실습 절차
 
-이 문서는 실행 절차와 설정 근거입니다. 제출할 개인 리서치 글의 본문은 직접 작성합니다.
+이 문서는 `과제1_노드_손으로_띄우기.pdf` 2쪽을 기준으로 한 실행 절차와 설정 근거입니다.
+제출 대상은 노션의 과제1 페이지와 구글 폼이며, 개인 리서치 글의 본문은 직접 작성합니다.
 
 ## 범위
 
@@ -12,15 +13,16 @@
 
 ## 실행
 
-Python 3.10 이상을 설치한 Windows의 프로젝트 디렉토리에서 실행합니다.
+Windows에서는 WSL2 Ubuntu를 사용합니다. Ubuntu에서 프로젝트 디렉토리로 이동한 뒤 실행합니다.
 
-```powershell
-. .\scripts\activate.ps1
-python .\scripts\hoodi_preflight.py
-python .\scripts\observe_hoodi.py --minutes 20 --checkpoint https://beaconstate-hoodi.chainsafe.io
+```bash
+source scripts/activate-wsl.sh
+python3 scripts/check_prerequisites_wsl.py
+python3 scripts/run_assignment1_wsl.py
 ```
 
-스크립트는 두 클라이언트를 시작한 시점부터 20분을 측정합니다. 체크포인트 다운로드와 초기화 시간도 포함합니다.
+스크립트는 geth를 시작한 시점부터 총 20분을 측정합니다. 첫 90초는 CL 없이 EL을 관찰하고 이후 Prysm을 연결합니다.
+체크포인트 다운로드와 초기화 시간도 포함합니다.
 API·메트릭 포트에 다른 프로세스가 있으면 시작하지 않습니다.
 각 실행은 독립적인 실행 ID를 사용하며 기존 데이터를 덮어쓰지 않습니다.
 
@@ -30,13 +32,14 @@ API·메트릭 포트에 다른 프로세스가 있으면 시작하지 않습니
 - `.local/hoodi/<실행 ID>/geth.jsonl`: geth 원본 로그
 - `.local/hoodi/<실행 ID>/prysm.jsonl`: Prysm 원본 로그
 - `.local/hoodi/<실행 ID>/samples.jsonl`: 30초 간격의 API 상태와 용량
-- `.local/hoodi/<실행 ID>/prysm-metrics.txt`: 종료 전 Prysm 메트릭
+- `.local/hoodi/<실행 ID>/`: 원본 API 응답과 외부 탐색기 응답도 보관
+- `evidence/week01/<실행 ID>/`: 공개용 API 응답·시계열·인증·포트 증거
 - `data/hoodi/<실행 ID>/`: 노드 DB 및 체인 데이터
 
-20분 후 Ctrl+Break 신호로 두 클라이언트를 정상 종료합니다.
-누적 데이터가 20GiB를 넘거나 드라이브 여유 공간이 15GiB 미만이면 조기 종료합니다.
+20분 후 SIGINT(Ctrl+C에 해당)로 두 클라이언트를 정상 종료합니다.
+누적 데이터가 20GiB를 넘으면 조기 종료합니다. geth 자체의 최소 여유 공간 보호도 활성화합니다.
 이는 관찰 시간 제한과 별개의 용량 보호 기준이며, 측정 주기에 따라 잠깐 초과할 수 있습니다.
-정상 종료 처리는 관찰 종료 후 별도로 기다립니다. 신호 후 60초 안에 끝나지 않은 프로세스는 강제 종료하고 그 사실을 기록합니다.
+정상 종료 처리는 관찰 종료 후 별도로 기다립니다. 90초 안에 끝나지 않은 프로세스는 추가 종료 조치를 하고 그 사실을 기록합니다.
 
 중간에 종료해야 하면 해당 실행 로그 폴더에 빈 `STOP` 파일을 만듭니다.
 스크립트는 다음 확인 시 정상 종료 절차를 실행합니다.
@@ -45,7 +48,7 @@ API·메트릭 포트에 다른 프로세스가 있으면 시작하지 않습니
 이미지 생성에는 Python 패키지 Pillow가 필요합니다.
 
 ```powershell
-python .\scripts\summarize_hoodi.py
+python .\scripts\summarize_assignment1.py
 ```
 
 결과는 `evidence/week01/<실행 ID>/`에 저장됩니다. 원본 로그의 로컬 경로와 네트워크 식별자는 공개 발췌에서 가립니다.
@@ -59,6 +62,7 @@ python .\scripts\summarize_hoodi.py
 | `--syncmode snap` | 현재 상태를 받는 일반적인 동기화 방식으로 시작 |
 | `--cache 512` | 16GB 노트북에서 캐시 예산을 512MiB로 제한. 프로세스 전체 메모리 상한은 아님 |
 | `--maxpeers 25` | 실습 중 피어 연결 수를 제한 |
+| `--nat none` | WSL2에서 자동 NAT 포트 매핑 없이 아웃바운드 피어 연결로 관찰 |
 | `--datadir.minfreedisk 15360` | geth 자체의 여유 디스크 보호 기준을 15GiB로 지정 |
 | `--http --http.addr 127.0.0.1 --http.port 8545` | 로컬 관찰용 JSON-RPC |
 | `--http.api eth,net,web3` | 동기화·블록·피어·버전 확인에 필요한 API |
@@ -66,7 +70,7 @@ python .\scripts\summarize_hoodi.py
 | `--authrpc.vhosts localhost,127.0.0.1` | 로컬 호스트명 허용 |
 | `--authrpc.jwtsecret` | Prysm과 같은 JWT 파일 사용 |
 | `--ipcdisable` | 이번 관찰에서 사용하지 않는 IPC 비활성화 |
-| `--log.format json --verbosity 3` | 파싱 가능한 정보 수준 로그 |
+| `--log.format json --verbosity 4` | 실제 Engine API 메서드 처리 로그를 확보하기 위한 디버그 수준 로그 |
 
 ## Prysm 옵션과 이유
 
@@ -77,10 +81,11 @@ python .\scripts\summarize_hoodi.py
 | `--execution-endpoint http://127.0.0.1:8551` | geth의 인증된 Engine API에 연결 |
 | `--jwt-secret` | geth와 같은 32바이트 비밀값 파일 사용 |
 | `--checkpoint-sync-url` | 공개 공급자의 최근 체크포인트에서 시작. 초기 상태에 대해 공급자를 신뢰하는 방식 |
+| `--genesis-beacon-api-url` | 과제 PDF와 같이 동일 공급자에서 genesis 상태를 받도록 명시 |
 | `--p2p-max-peers 40` | 피어 수와 노트북 자원 사용 사이의 실습용 절충 |
 | `--http-host 127.0.0.1 --http-port 3500` | 로컬 Beacon REST API 관찰 |
 | `--rpc-host 127.0.0.1` | gRPC 서버를 로컬에 바인딩 |
-| `--monitoring-host 127.0.0.1 --monitoring-port 18080` | 로컬 PeerDAS·동기화 메트릭 관찰 |
+| `--monitoring-host 127.0.0.1` | 기본 8080 메트릭 포트를 로컬에 바인딩 |
 | `--log-format json --verbosity debug` | 커스터디와 초기화 관련 세부 로그 확보 |
 | `--accept-terms-of-use` | 비대화식 실행을 위한 이용조건 수락 옵션 |
 
@@ -89,11 +94,18 @@ PeerDAS 커스터디 컬럼 수는 기본 네트워크·클라이언트 동작�
 
 ## 확인할 증거
 
-1. geth: Hoodi chain ID `0x88bb0`, 피어 수, `eth_syncing`의 목표·현재 블록과 상태 다운로드 증가
-2. Prysm: Hoodi 선택, 체크포인트 초기화, 실행 클라이언트 연결, 피어 연결, head slot
-3. JWT: 두 노드의 같은 파일 경로 사용 및 성공적인 실행 엔드포인트 연결. 파일 내용은 공개하지 않음
-4. PeerDAS: 커스터디 그룹·컬럼 관련 실제 로그와 가능하면 메트릭
-5. 종료: 두 프로세스의 정상 종료 로그와 관찰 후 데이터 크기
+1. CL 없는 EL: 첫 90초 동안의 경고와 블록 높이, 피어 연결 여부
+2. EL·CL 연결: Prysm 시작 전후와 실제 `engine_newPayload`·`engine_forkchoiceUpdated` 처리 로그
+3. 체크포인트 검증: 로컬 `headers/finalized`와 같은 slot의 외부 탐색기 Beacon state_root 대조
+4. 동기화 단계: geth 로그 단계와 `eth_syncing` 시간별 표본
+5. PeerDAS: `node/identity` 전체 응답의 `metadata.custody_group_count` 등 실제 필드 확인
+
+추가로 Docker hello-world, kind bay 클러스터 Ready와 삭제, Kurtosis 버전을 확인합니다.
+CS 질문은 JWT·HMAC을 선택해 토큰 없음·잘못된 비밀·정상 비밀의 HTTP 응답을 비교합니다.
+프로세스별 실제 리슨 포트도 `ss -tulpn`으로 수집합니다.
+
+관찰 후에는 `du -sh`를 기록하고, 노드가 종료된 것을 확인한 다음 이번 실습이 만든 체인 데이터만 삭제합니다.
+원본 로그·API 응답·설정·증거 이미지는 별도로 보존합니다.
 
 `eth_blockNumber`가 0이거나 `is_optimistic=true`라는 이유만으로 초기 동기화가 실패했다고 단정하지 않습니다.
 실행 계층이 상태를 받는 동안에는 비콘 체인의 head를 따라가도 실행 검증이 완료되지 않을 수 있습니다.

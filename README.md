@@ -63,10 +63,21 @@ geth는 공식 Azure 배포처의 Content-MD5로 전송 오류를 확인합니�
 | 5 | Go RPC 게이트웨이 | 뒤처진 노드 제외, 재시도, 장애 전환 로그 |
 | 6 | 최종 발표, 선택 reorg 인덱서 | 저장소와 실습 결과 발표 |
 
-1주차는 운영자의 추가 공지에 맞춰 Hoodi 연결을 20분간 관찰하고 종료합니다.
+1주차는 `과제1_노드_손으로_띄우기.pdf`를 기준으로 WSL2 Ubuntu에서 수행합니다.
+운영자의 추가 공지에 따라 관찰 시간을 20분으로 적용하고, 증거와 용량을 기록한 뒤 체인 데이터를 정리합니다.
+
+```bash
+# WSL Ubuntu에서 이 프로젝트 디렉토리로 이동한 뒤
+source scripts/activate-wsl.sh
+python3 scripts/check_prerequisites_wsl.py
+python3 scripts/run_assignment1_wsl.py
+```
+
+- [과제1 상세 가이드 재실행 결과](evidence/week01/assignment1-wsl-20261107-232834/assignment1-results.md)
+- [상세 요구사항 점검](docs/week01/requirements-audit.md)
 
 - [실행 절차와 옵션의 이유](docs/week01/runbook.md)
-- [2026-11-07 관찰 증거](evidence/week01/20261107-183214/observation.md)
+- [이전 Windows 실행 기록](evidence/week01/20261107-183214/observation.md): 상세 가이드 확인 전의 별도 실행
 
 로컬 devnet과 Kubernetes 배포는 이후 주차의 실습입니다.
 

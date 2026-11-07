@@ -1,0 +1,52 @@
+[
+  {
+    "name": "kind",
+    "version": "v0.33.0",
+    "filename": "kind-linux-amd64",
+    "url": "https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-linux-amd64",
+    "algorithm": "sha256",
+    "expected": "aee6151561422756b764a4ae28e7f44cda5af5a9eead3cc9985112b1de8d8e0d",
+    "installed": "tools\\linux\\bin\\kind",
+    "sha256": "aee6151561422756b764a4ae28e7f44cda5af5a9eead3cc9985112b1de8d8e0d"
+  },
+  {
+    "name": "kurtosis",
+    "version": "1.22.2",
+    "filename": "kurtosis-cli_1.22.2_linux_amd64.tar.gz",
+    "url": "https://github.com/kurtosis-tech/kurtosis-cli-release-artifacts/releases/download/1.22.2/kurtosis-cli_1.22.2_linux_amd64.tar.gz",
+    "algorithm": "sha256",
+    "expected": "789be2d263e3ba731b8bc99e7bf2162f58efa8d085e481f2aecfcccbe1b46734",
+    "installed": "tools\\linux\\bin\\kurtosis",
+    "sha256": "03f59404218b933d917c0daf0582f58693e47ab695d9a8d3edc42899a3578859"
+  },
+  {
+    "name": "beacon-chain",
+    "version": "v7.3.1",
+    "filename": "beacon-chain-v7.3.1-linux-amd64",
+    "url": "https://github.com/OffchainLabs/prysm/releases/download/v7.3.1/beacon-chain-v7.3.1-linux-amd64",
+    "algorithm": "sha256",
+    "expected": "4e740bd2eabc98863607c649062f2e8720d4e12ccab28fc59ec6e84cbc90da3e",
+    "installed": "tools\\linux\\bin\\beacon-chain",
+    "sha256": "4e740bd2eabc98863607c649062f2e8720d4e12ccab28fc59ec6e84cbc90da3e"
+  },
+  {
+    "name": "kubectl",
+    "version": "v1.37.2",
+    "filename": "kubectl-v1.37.2-linux-amd64",
+    "url": "https://dl.k8s.io/release/v1.37.2/bin/linux/amd64/kubectl",
+    "algorithm": "sha256",
+    "expected": "c04487523e7aa7d1493f7808174c899db93d7a9cf57531420cd76b9bd415f8f4",
+    "installed": "tools\\linux\\bin\\kubectl",
+    "sha256": "c04487523e7aa7d1493f7808174c899db93d7a9cf57531420cd76b9bd415f8f4"
+  },
+  {
+    "name": "geth",
+    "version": "v1.17.10",
+    "filename": "geth-linux-amd64-1.17.10-1df30b18.tar.gz",
+    "url": "https://gethstore.blob.core.windows.net/builds/geth-linux-amd64-1.17.10-1df30b18.tar.gz",
+    "algorithm": "md5",
+    "expected": "944f19920a2457cc62a852229149a21d",
+    "installed": "tools\\linux\\bin\\geth",
+    "sha256": "45335929e149413c9f680209c87fa14adc5750387da6f5f30b7b2bd24d2d54ea"
+  }
+]

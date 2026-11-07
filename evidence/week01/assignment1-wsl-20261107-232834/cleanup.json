@@ -1,0 +1,26 @@
+﻿[
+    {
+        "Run":  "20261107-183214",
+        "Client":  "geth",
+        "Status":  "removed",
+        "Bytes":  7379893713
+    },
+    {
+        "Run":  "20261107-183214",
+        "Client":  "prysm",
+        "Status":  "removed",
+        "Bytes":  1258111357
+    },
+    {
+        "Run":  "assignment1-wsl-20261107-232834",
+        "Client":  "geth",
+        "Status":  "removed",
+        "Bytes":  1569517058
+    },
+    {
+        "Run":  "assignment1-wsl-20261107-232834",
+        "Client":  "prysm",
+        "Status":  "removed",
+        "Bytes":  877180540
+    }
+]

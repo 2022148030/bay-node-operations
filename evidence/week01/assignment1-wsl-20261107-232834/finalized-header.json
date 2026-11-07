@@ -1,0 +1,18 @@
+{
+  "execution_optimistic": false,
+  "finalized": true,
+  "data": {
+    "header": {
+      "message": {
+        "slot": "4320640",
+        "proposer_index": "553366",
+        "parent_root": "0x2a27eaab6ee93e7ab1320157ad0e3f3c22c4d7929aae3c1c68e6ce9003fdcf23",
+        "state_root": "0xab31c558cd670ac2b8936b220804ad7bd411352406f38fedaafdd5a6128ce27a",
+        "body_root": "0x979286816f5e3796555d6d8775ba101a1354c182757b024006bf6d41aa50802c"
+      },
+      "signature": "0x95b84369963d41114a3c7fb563edb08829d6a9fe0aac1dfc109967f05ddf478aeafbaae63e343227eb34b02b224208fe0cd52e17f0fd2221289291d4bd5edfbb69d9436c36ef5548f57fc2dd8f61aaf4955d5d47585b68a0d0583cc5d7c49361"
+    },
+    "root": "0xc866b4dbc0422f4e0c4bd7eaf51fee05196979bd5517b4b5c85e47baa1e9920c",
+    "canonical": true
+  }
+}

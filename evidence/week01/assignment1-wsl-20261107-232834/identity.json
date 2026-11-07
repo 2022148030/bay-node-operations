@@ -1,0 +1,13 @@
+{
+  "data": {
+    "peer_id": "[redacted]",
+    "p2p_addresses": "[redacted]",
+    "discovery_addresses": "[redacted]",
+    "metadata": {
+      "seq_number": "1",
+      "attnets": "0x0000000000180000",
+      "syncnets": "0x00",
+      "custody_group_count": "4"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "run_id": "assignment1-wsl-20261107-232834",
+  "started_utc": "2026-11-07T14:28:34.187038+00:00",
+  "planned_seconds": 1200,
+  "solo_seconds": 90,
+  "environment": "WSL2 Ubuntu",
+  "pids": {
+    "geth": 3443,
+    "prysm": 3775
+  },
+  "shutdown": {
+    "geth": {
+      "signal": "SIGINT",
+      "returncode": 0
+    },
+    "prysm": {
+      "signal": "SIGINT",
+      "returncode": 0
+    }
+  },
+  "checkpoint": "https://hoodi.checkpoint.sigp.io",
+  "prysm_started_utc": "2026-11-07T14:30:04.666038+00:00",
+  "prysm_start_elapsed_seconds": 90.2,
+  "observed_seconds": 1200.4,
+  "observation_ended_utc": "2026-11-07T14:48:27.592712+00:00",
+  "stop_reason": "time_limit",
+  "stopped_utc": "2026-11-07T14:49:19.831490+00:00",
+  "data_bytes": {
+    "geth": 1569517058,
+    "prysm": 877180540
+  },
+  "du": "1.5G\t${PROJECT_ROOT}/data/hoodi/assignment1-wsl-20261107-232834/geth\n837M\t${PROJECT_ROOT}/data/hoodi/assignment1-wsl-20261107-232834/prysm\n"
+}

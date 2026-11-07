@@ -1,0 +1,53 @@
+{
+  "slot": "4320640",
+  "local_state_root": "0xab31c558cd670ac2b8936b220804ad7bd411352406f38fedaafdd5a6128ce27a",
+  "sources": [
+    {
+      "url": "https://dora.hoodi.ethpandaops.io/api/v1/slot/4320640",
+      "http_status": 200,
+      "error": null,
+      "state_roots": [
+        "0xab31c558cd670ac2b8936b220804ad7bd411352406f38fedaafdd5a6128ce27a"
+      ],
+      "match": true,
+      "html_state_root_match": false
+    },
+    {
+      "url": "https://dora.hoodi.ethpandaops.io/slot/4320640",
+      "http_status": 200,
+      "error": null,
+      "state_roots": [],
+      "match": true,
+      "html_state_root_match": true
+    },
+    {
+      "url": "https://light-hoodi.beaconcha.in/slot/4320640",
+      "http_status": 403,
+      "error": null,
+      "state_roots": [],
+      "match": false,
+      "html_state_root_match": false
+    },
+    {
+      "url": "https://hoodi.beaconstate.ethstaker.cc/eth/v1/beacon/headers/4320640",
+      "http_status": 404,
+      "error": null,
+      "state_roots": [],
+      "match": false,
+      "html_state_root_match": false
+    },
+    {
+      "url": "https://hoodi.beaconstate.ethstaker.cc/eth/v2/beacon/blocks/4320640",
+      "http_status": 200,
+      "error": null,
+      "state_roots": [
+        "0xab31c558cd670ac2b8936b220804ad7bd411352406f38fedaafdd5a6128ce27a",
+        "0x8ebda8c77da2097c0135e79564a70ba6dd85b2ef4c65a6243406a199e5de6de4"
+      ],
+      "match": true,
+      "html_state_root_match": false
+    }
+  ],
+  "verified": true,
+  "note": "Alternative sources; not the assigned hoodi.beaconcha.in page"
+}

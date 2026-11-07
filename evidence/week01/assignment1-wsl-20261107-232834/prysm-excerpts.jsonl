@@ -1,0 +1,5 @@
+{"earliestAvailableSlot": 4320640, "groupCount": 4, "level": "debug", "msg": "Custody info", "package": "beacon-chain/db/kv", "time": "2026-11-07 23:34:31.70"}
+{"endpoint": "http://127.0.0.1:8551", "level": "info", "msg": "Connected to new endpoint", "package": "beacon-chain/execution", "time": "2026-11-07 23:34:46.50"}
+{"currentSlot": 4320730, "level": "info", "msg": "Synced to head of chain", "package": "beacon-chain/sync/initial-sync", "syncedSlot": 4320729, "time": "2026-11-07 23:36:09.48"}
+{"level": "info", "msg": "Got interrupt, shutting down...", "package": "beacon-chain/node", "time": "2026-11-07 23:48:27.59"}
+{"level": "info", "msg": "Stopping beacon node", "package": "beacon-chain/node", "time": "2026-11-07 23:48:27.60"}

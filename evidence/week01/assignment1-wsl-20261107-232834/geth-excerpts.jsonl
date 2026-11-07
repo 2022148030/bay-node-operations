@@ -1,0 +1,16 @@
+{"t": "2026-11-07T23:29:11.39833625+09:00", "lvl": "warn", "msg": "Beacon client online, but no consensus updates received in a while. Please fix your beacon client to follow the chain!"}
+{"t": "2026-11-07T23:34:09.484507964+09:00", "lvl": "warn", "msg": "Beacon client online, but no consensus updates received in a while. Please fix your beacon client to follow the chain!"}
+{"t": "2026-11-07T23:34:53.017605719+09:00", "lvl": "debug", "msg": "Served engine_newPayloadV4", "conn": "127.0.0.1:35112", "reqid": "7", "duration": "16.689106ms"}
+{"t": "2026-11-07T23:34:59.253352822+09:00", "lvl": "debug", "msg": "Served engine_newPayloadV4", "conn": "127.0.0.1:35112", "reqid": "8", "duration": "3.927611ms"}
+{"t": "2026-11-07T23:36:15.045050058+09:00", "lvl": "debug", "msg": "Served engine_forkchoiceUpdatedV3", "conn": "127.0.0.1:52100", "reqid": "98", "duration": "10.727503ms"}
+{"t": "2026-11-07T23:36:15.411325755+09:00", "lvl": "debug", "msg": "Served engine_forkchoiceUpdatedV3", "conn": "127.0.0.1:52100", "reqid": "101", "duration": "1.996275ms"}
+{"t": "2026-11-07T23:36:15.713210442+09:00", "lvl": "info", "msg": "Syncing beacon headers", "downloaded": 512, "left": 3968510, "eta": "1h26m20.334s"}
+{"t": "2026-11-07T23:36:26.598256935+09:00", "lvl": "info", "msg": "Syncing beacon headers", "downloaded": 62976, "left": 3906046, "eta": "11m56.591s"}
+{"t": "2026-11-07T23:48:19.613275728+09:00", "lvl": "debug", "msg": "Served engine_forkchoiceUpdatedV3", "conn": "127.0.0.1:37256", "reqid": "396", "duration": "4.974251991s"}
+{"t": "2026-11-07T23:48:27.59475825+09:00", "lvl": "info", "msg": "Got interrupt, shutting down..."}
+{"t": "2026-11-07T23:48:27.615261357+09:00", "lvl": "debug", "msg": "RPC server shutting down"}
+{"t": "2026-11-07T23:48:27.62422607+09:00", "lvl": "debug", "msg": "RPC server shutting down"}
+{"t": "2026-11-07T23:48:28.959534367+09:00", "lvl": "debug", "msg": "Served engine_newPayloadV4", "conn": "127.0.0.1:60032", "reqid": "399", "duration": "3.213207768s"}
+{"t": "2026-11-07T23:48:29.245792095+09:00", "lvl": "debug", "msg": "RPC server shutting down"}
+{"t": "2026-11-07T23:48:30.323752655+09:00", "lvl": "info", "msg": "Syncing beacon headers", "downloaded": 2448384, "left": 1520638, "eta": "7m39.567s"}
+{"t": "2026-11-07T23:48:34.216410864+09:00", "lvl": "info", "msg": "Blockchain stopped"}

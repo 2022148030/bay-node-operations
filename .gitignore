@@ -1,5 +1,6 @@
 # Local installations, caches, node data, and private configuration
 tools/bin/
+tools/linux/bin/
 tools/downloads/
 tools/go/
 .local/
