@@ -1,0 +1,13 @@
+{
+  "checked_at": 1795876748.3362875,
+  "cluster": "bay-gitops",
+  "version": "Geth/v1.17.5-stable-9621c6ad/linux-amd64/go1.26.5",
+  "block_start": 38,
+  "block_end": 41,
+  "sync": "Synced",
+  "health": "Healthy",
+  "replicas": 1,
+  "dev_period": 12,
+  "block_stall_alerts": [],
+  "all_pods_ready": true
+}

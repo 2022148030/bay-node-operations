@@ -1,0 +1,145 @@
+{
+  "apiVersion": "apps/v1",
+  "kind": "StatefulSet",
+  "metadata": {
+    "annotations": {
+      "argocd.argoproj.io/tracking-id": "geth-dev:apps/StatefulSet:default/geth-dev",
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"apps/v1\",\"kind\":\"StatefulSet\",\"metadata\":{\"annotations\":{\"argocd.argoproj.io/tracking-id\":\"geth-dev:apps/StatefulSet:default/geth-dev\"},\"name\":\"geth-dev\",\"namespace\":\"default\"},\"spec\":{\"replicas\":1,\"selector\":{\"matchLabels\":{\"app\":\"geth-dev\"}},\"serviceName\":\"geth-dev\",\"template\":{\"metadata\":{\"labels\":{\"app\":\"geth-dev\"}},\"spec\":{\"containers\":[{\"args\":[\"--dev\",\"--dev.period=12\",\"--datadir=/data\",\"--http\",\"--http.addr=0.0.0.0\",\"--http.vhosts=*\",\"--http.api=eth,net,web3,txpool,debug\",\"--metrics\",\"--metrics.addr=0.0.0.0\",\"--metrics.port=6060\"],\"image\":\"ethereum/client-go:v1.17.5\",\"name\":\"geth\",\"ports\":[{\"containerPort\":8545,\"name\":\"http-rpc\"},{\"containerPort\":6060,\"name\":\"metrics\"}],\"readinessProbe\":{\"initialDelaySeconds\":5,\"periodSeconds\":5,\"tcpSocket\":{\"port\":8545}},\"resources\":{\"limits\":{\"memory\":\"1Gi\"},\"requests\":{\"cpu\":\"250m\",\"memory\":\"256Mi\"}},\"volumeMounts\":[{\"mountPath\":\"/data\",\"name\":\"chaindata\"}]}],\"enableServiceLinks\":false}},\"volumeClaimTemplates\":[{\"metadata\":{\"name\":\"chaindata\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"resources\":{\"requests\":{\"storage\":\"2Gi\"}}}}]}}\n"
+    },
+    "creationTimestamp": "2026-11-28T14:22:52Z",
+    "generation": 6,
+    "name": "geth-dev",
+    "namespace": "default",
+    "resourceVersion": "3489",
+    "uid": "69d8045e-191a-47c5-b4c8-ef2ae7cca68e"
+  },
+  "spec": {
+    "persistentVolumeClaimRetentionPolicy": {
+      "whenDeleted": "Retain",
+      "whenScaled": "Retain"
+    },
+    "podManagementPolicy": "OrderedReady",
+    "replicas": 1,
+    "revisionHistoryLimit": 10,
+    "selector": {
+      "matchLabels": {
+        "app": "geth-dev"
+      }
+    },
+    "serviceName": "geth-dev",
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "geth-dev"
+        }
+      },
+      "spec": {
+        "containers": [
+          {
+            "args": [
+              "--dev",
+              "--dev.period=12",
+              "--datadir=/data",
+              "--http",
+              "--http.addr=0.0.0.0",
+              "--http.vhosts=*",
+              "--http.api=eth,net,web3,txpool,debug",
+              "--metrics",
+              "--metrics.addr=0.0.0.0",
+              "--metrics.port=6060"
+            ],
+            "image": "ethereum/client-go:v1.17.5",
+            "imagePullPolicy": "IfNotPresent",
+            "name": "geth",
+            "ports": [
+              {
+                "containerPort": 8545,
+                "name": "http-rpc",
+                "protocol": "TCP"
+              },
+              {
+                "containerPort": 6060,
+                "name": "metrics",
+                "protocol": "TCP"
+              }
+            ],
+            "readinessProbe": {
+              "failureThreshold": 3,
+              "initialDelaySeconds": 5,
+              "periodSeconds": 5,
+              "successThreshold": 1,
+              "tcpSocket": {
+                "port": 8545
+              },
+              "timeoutSeconds": 1
+            },
+            "resources": {
+              "limits": {
+                "memory": "1Gi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "256Mi"
+              }
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/data",
+                "name": "chaindata"
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": false,
+        "restartPolicy": "Always",
+        "schedulerName": "default-scheduler",
+        "securityContext": {},
+        "terminationGracePeriodSeconds": 30
+      }
+    },
+    "updateStrategy": {
+      "rollingUpdate": {
+        "maxUnavailable": 1,
+        "partition": 0
+      },
+      "type": "RollingUpdate"
+    },
+    "volumeClaimTemplates": [
+      {
+        "apiVersion": "v1",
+        "kind": "PersistentVolumeClaim",
+        "metadata": {
+          "name": "chaindata"
+        },
+        "spec": {
+          "accessModes": [
+            "ReadWriteOnce"
+          ],
+          "resources": {
+            "requests": {
+              "storage": "2Gi"
+            }
+          },
+          "volumeMode": "Filesystem"
+        },
+        "status": {
+          "phase": "Pending"
+        }
+      }
+    ]
+  },
+  "status": {
+    "availableReplicas": 1,
+    "collisionCount": 0,
+    "currentReplicas": 1,
+    "currentRevision": "geth-dev-7495476fb7",
+    "observedGeneration": 6,
+    "readyReplicas": 1,
+    "replicas": 1,
+    "updateRevision": "geth-dev-7495476fb7",
+    "updatedReplicas": 1
+  }
+}

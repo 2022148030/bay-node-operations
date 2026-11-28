@@ -1,0 +1,7 @@
+{
+  "started_at": 1795876692.358593,
+  "old_pod_uid": "3eed9916-9858-4785-a0ed-7ae6cb86309d",
+  "replica_restored_seconds": 2.9701168537139893,
+  "ready_seconds": 10.345536708831787,
+  "final_version": "Geth/v1.17.5-stable-9621c6ad/linux-amd64/go1.26.5"
+}

@@ -1,0 +1,732 @@
+[
+  {
+    "time": 1795876693.70027,
+    "elapsed": 1.341676950454712,
+    "replicas": 0,
+    "ready": 1,
+    "sync": {
+      "comparedTo": {
+        "destination": {
+          "namespace": "default",
+          "server": "https://kubernetes.default.svc"
+        },
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      },
+      "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+      "status": "Synced"
+    },
+    "operation": {
+      "finishedAt": "2026-11-28T14:38:13Z",
+      "message": "successfully synced (all tasks run)",
+      "operation": {
+        "initiatedBy": {
+          "automated": true
+        },
+        "retry": {
+          "limit": 5
+        },
+        "sync": {
+          "autoHealAttemptsCount": 1,
+          "prune": true,
+          "resources": [
+            {
+              "group": "apps",
+              "kind": "StatefulSet",
+              "name": "geth-dev"
+            }
+          ],
+          "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+          "source": {
+            "path": "k8s",
+            "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+            "targetRevision": "main"
+          }
+        }
+      },
+      "phase": "Succeeded",
+      "startedAt": "2026-11-28T14:38:12Z",
+      "syncResult": {
+        "resources": [
+          {
+            "group": "apps",
+            "hookPhase": "Running",
+            "images": [
+              "ethereum/client-go:v1.17.5"
+            ],
+            "kind": "StatefulSet",
+            "message": "statefulset.apps/geth-dev configured",
+            "name": "geth-dev",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          }
+        ],
+        "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      }
+    },
+    "pods": [
+      {
+        "uid": "3eed9916-9858-4785-a0ed-7ae6cb86309d",
+        "deleting": "2026-11-28T14:38:42Z",
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:37:46Z",
+            "observedGeneration": 2,
+            "status": "True",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:37:45Z",
+            "observedGeneration": 2,
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:37:52Z",
+            "observedGeneration": 2,
+            "status": "True",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:37:52Z",
+            "observedGeneration": 2,
+            "status": "True",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:37:45Z",
+            "observedGeneration": 2,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": 1795876695.3287098,
+    "elapsed": 2.9701168537139893,
+    "replicas": 1,
+    "ready": 0,
+    "sync": {
+      "comparedTo": {
+        "destination": {
+          "namespace": "default",
+          "server": "https://kubernetes.default.svc"
+        },
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      },
+      "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+      "status": "Synced"
+    },
+    "operation": {
+      "finishedAt": "2026-11-28T14:38:13Z",
+      "message": "successfully synced (all tasks run)",
+      "operation": {
+        "initiatedBy": {
+          "automated": true
+        },
+        "retry": {
+          "limit": 5
+        },
+        "sync": {
+          "autoHealAttemptsCount": 1,
+          "prune": true,
+          "resources": [
+            {
+              "group": "apps",
+              "kind": "StatefulSet",
+              "name": "geth-dev"
+            }
+          ],
+          "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+          "source": {
+            "path": "k8s",
+            "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+            "targetRevision": "main"
+          }
+        }
+      },
+      "phase": "Succeeded",
+      "startedAt": "2026-11-28T14:38:12Z",
+      "syncResult": {
+        "resources": [
+          {
+            "group": "apps",
+            "hookPhase": "Running",
+            "images": [
+              "ethereum/client-go:v1.17.5"
+            ],
+            "kind": "StatefulSet",
+            "message": "statefulset.apps/geth-dev configured",
+            "name": "geth-dev",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          }
+        ],
+        "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      }
+    },
+    "pods": [
+      {
+        "uid": "423fd84c-2a45-49c3-8976-418fdc35cf72",
+        "deleting": null,
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:14Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "message": "containers with unready status: [geth]",
+            "observedGeneration": 1,
+            "reason": "ContainersNotReady",
+            "status": "False",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "message": "containers with unready status: [geth]",
+            "observedGeneration": 1,
+            "reason": "ContainersNotReady",
+            "status": "False",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": 1795876696.9424593,
+    "elapsed": 4.583866357803345,
+    "replicas": 1,
+    "ready": 0,
+    "sync": {
+      "comparedTo": {
+        "destination": {
+          "namespace": "default",
+          "server": "https://kubernetes.default.svc"
+        },
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      },
+      "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+      "status": "Synced"
+    },
+    "operation": {
+      "finishedAt": "2026-11-28T14:38:13Z",
+      "message": "successfully synced (all tasks run)",
+      "operation": {
+        "initiatedBy": {
+          "automated": true
+        },
+        "retry": {
+          "limit": 5
+        },
+        "sync": {
+          "autoHealAttemptsCount": 1,
+          "prune": true,
+          "resources": [
+            {
+              "group": "apps",
+              "kind": "StatefulSet",
+              "name": "geth-dev"
+            }
+          ],
+          "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+          "source": {
+            "path": "k8s",
+            "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+            "targetRevision": "main"
+          }
+        }
+      },
+      "phase": "Succeeded",
+      "startedAt": "2026-11-28T14:38:12Z",
+      "syncResult": {
+        "resources": [
+          {
+            "group": "apps",
+            "hookPhase": "Running",
+            "images": [
+              "ethereum/client-go:v1.17.5"
+            ],
+            "kind": "StatefulSet",
+            "message": "statefulset.apps/geth-dev configured",
+            "name": "geth-dev",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          }
+        ],
+        "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      }
+    },
+    "pods": [
+      {
+        "uid": "423fd84c-2a45-49c3-8976-418fdc35cf72",
+        "deleting": null,
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:14Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "message": "containers with unready status: [geth]",
+            "observedGeneration": 1,
+            "reason": "ContainersNotReady",
+            "status": "False",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "message": "containers with unready status: [geth]",
+            "observedGeneration": 1,
+            "reason": "ContainersNotReady",
+            "status": "False",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": 1795876698.6396265,
+    "elapsed": 6.281033515930176,
+    "replicas": 1,
+    "ready": 0,
+    "sync": {
+      "comparedTo": {
+        "destination": {
+          "namespace": "default",
+          "server": "https://kubernetes.default.svc"
+        },
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      },
+      "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+      "status": "Synced"
+    },
+    "operation": {
+      "finishedAt": "2026-11-28T14:38:13Z",
+      "message": "successfully synced (all tasks run)",
+      "operation": {
+        "initiatedBy": {
+          "automated": true
+        },
+        "retry": {
+          "limit": 5
+        },
+        "sync": {
+          "autoHealAttemptsCount": 1,
+          "prune": true,
+          "resources": [
+            {
+              "group": "apps",
+              "kind": "StatefulSet",
+              "name": "geth-dev"
+            }
+          ],
+          "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+          "source": {
+            "path": "k8s",
+            "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+            "targetRevision": "main"
+          }
+        }
+      },
+      "phase": "Succeeded",
+      "startedAt": "2026-11-28T14:38:12Z",
+      "syncResult": {
+        "resources": [
+          {
+            "group": "apps",
+            "hookPhase": "Running",
+            "images": [
+              "ethereum/client-go:v1.17.5"
+            ],
+            "kind": "StatefulSet",
+            "message": "statefulset.apps/geth-dev configured",
+            "name": "geth-dev",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          }
+        ],
+        "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      }
+    },
+    "pods": [
+      {
+        "uid": "423fd84c-2a45-49c3-8976-418fdc35cf72",
+        "deleting": null,
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:14Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "message": "containers with unready status: [geth]",
+            "observedGeneration": 1,
+            "reason": "ContainersNotReady",
+            "status": "False",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "message": "containers with unready status: [geth]",
+            "observedGeneration": 1,
+            "reason": "ContainersNotReady",
+            "status": "False",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": 1795876700.678656,
+    "elapsed": 8.32006311416626,
+    "replicas": 1,
+    "ready": 0,
+    "sync": {
+      "comparedTo": {
+        "destination": {
+          "namespace": "default",
+          "server": "https://kubernetes.default.svc"
+        },
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      },
+      "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+      "status": "Synced"
+    },
+    "operation": {
+      "finishedAt": "2026-11-28T14:38:13Z",
+      "message": "successfully synced (all tasks run)",
+      "operation": {
+        "initiatedBy": {
+          "automated": true
+        },
+        "retry": {
+          "limit": 5
+        },
+        "sync": {
+          "autoHealAttemptsCount": 1,
+          "prune": true,
+          "resources": [
+            {
+              "group": "apps",
+              "kind": "StatefulSet",
+              "name": "geth-dev"
+            }
+          ],
+          "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+          "source": {
+            "path": "k8s",
+            "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+            "targetRevision": "main"
+          }
+        }
+      },
+      "phase": "Succeeded",
+      "startedAt": "2026-11-28T14:38:12Z",
+      "syncResult": {
+        "resources": [
+          {
+            "group": "apps",
+            "hookPhase": "Running",
+            "images": [
+              "ethereum/client-go:v1.17.5"
+            ],
+            "kind": "StatefulSet",
+            "message": "statefulset.apps/geth-dev configured",
+            "name": "geth-dev",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          }
+        ],
+        "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      }
+    },
+    "pods": [
+      {
+        "uid": "423fd84c-2a45-49c3-8976-418fdc35cf72",
+        "deleting": null,
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:14Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "message": "containers with unready status: [geth]",
+            "observedGeneration": 1,
+            "reason": "ContainersNotReady",
+            "status": "False",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "message": "containers with unready status: [geth]",
+            "observedGeneration": 1,
+            "reason": "ContainersNotReady",
+            "status": "False",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": 1795876702.7041297,
+    "elapsed": 10.345536708831787,
+    "replicas": 1,
+    "ready": 1,
+    "sync": {
+      "comparedTo": {
+        "destination": {
+          "namespace": "default",
+          "server": "https://kubernetes.default.svc"
+        },
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      },
+      "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+      "status": "Synced"
+    },
+    "operation": {
+      "finishedAt": "2026-11-28T14:38:13Z",
+      "message": "successfully synced (all tasks run)",
+      "operation": {
+        "initiatedBy": {
+          "automated": true
+        },
+        "retry": {
+          "limit": 5
+        },
+        "sync": {
+          "autoHealAttemptsCount": 1,
+          "prune": true,
+          "resources": [
+            {
+              "group": "apps",
+              "kind": "StatefulSet",
+              "name": "geth-dev"
+            }
+          ],
+          "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+          "source": {
+            "path": "k8s",
+            "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+            "targetRevision": "main"
+          }
+        }
+      },
+      "phase": "Succeeded",
+      "startedAt": "2026-11-28T14:38:12Z",
+      "syncResult": {
+        "resources": [
+          {
+            "group": "apps",
+            "hookPhase": "Running",
+            "images": [
+              "ethereum/client-go:v1.17.5"
+            ],
+            "kind": "StatefulSet",
+            "message": "statefulset.apps/geth-dev configured",
+            "name": "geth-dev",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          }
+        ],
+        "revision": "fca7b8fe611868b08988ef76d0e22d67ebf31354",
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      }
+    },
+    "pods": [
+      {
+        "uid": "423fd84c-2a45-49c3-8976-418fdc35cf72",
+        "deleting": null,
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:14Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:20Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:20Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-28T14:38:13Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ]
+      }
+    ]
+  }
+]

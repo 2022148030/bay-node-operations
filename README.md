@@ -109,3 +109,9 @@ python3 scripts/run_assignment1_wsl.py
 - [Prysm](https://prysm.offchainlabs.com/docs/install-prysm/install-with-script/)
 - [Go](https://go.dev/dl/)
 - [GitHub CLI](https://cli.github.com/)
+
+## 과제 3 GitOps와 모니터링
+
+- [실행 결과와 접속 방법](docs/week03/results.md)
+- [Grafana 및 알람 캡처와 실측 증거](evidence/week03/)
+- [Argo CD Application](argocd/geth-app.yaml) · [geth 설정과 알람 규칙](k8s/)

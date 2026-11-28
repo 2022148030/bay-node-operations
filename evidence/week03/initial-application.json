@@ -1,0 +1,211 @@
+{
+  "apiVersion": "argoproj.io/v1alpha1",
+  "kind": "Application",
+  "metadata": {
+    "annotations": {
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"argoproj.io/v1alpha1\",\"kind\":\"Application\",\"metadata\":{\"annotations\":{},\"name\":\"geth-dev\",\"namespace\":\"argocd\"},\"spec\":{\"destination\":{\"namespace\":\"default\",\"server\":\"https://kubernetes.default.svc\"},\"project\":\"default\",\"source\":{\"path\":\"k8s\",\"repoURL\":\"https://github.com/2022148030/bay-node-operations.git\",\"targetRevision\":\"main\"},\"syncPolicy\":{\"automated\":{\"prune\":true,\"selfHeal\":true}}}}\n"
+    },
+    "creationTimestamp": "2026-11-28T14:22:45Z",
+    "generation": 12,
+    "name": "geth-dev",
+    "namespace": "argocd",
+    "resourceVersion": "2015",
+    "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+  },
+  "spec": {
+    "destination": {
+      "namespace": "default",
+      "server": "https://kubernetes.default.svc"
+    },
+    "project": "default",
+    "source": {
+      "path": "k8s",
+      "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+      "targetRevision": "main"
+    },
+    "syncPolicy": {
+      "automated": {
+        "prune": true,
+        "selfHeal": true
+      }
+    }
+  },
+  "status": {
+    "controllerNamespace": "argocd",
+    "health": {
+      "lastTransitionTime": "2026-11-28T14:23:12Z",
+      "status": "Healthy"
+    },
+    "history": [
+      {
+        "deployStartedAt": "2026-11-28T14:22:51Z",
+        "deployedAt": "2026-11-28T14:22:52Z",
+        "id": 0,
+        "initiatedBy": {
+          "automated": true
+        },
+        "revision": "60db3978bed4a049ed91f4205263846a059438d2",
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      }
+    ],
+    "operationState": {
+      "finishedAt": "2026-11-28T14:22:52Z",
+      "message": "successfully synced (all tasks run)",
+      "operation": {
+        "initiatedBy": {
+          "automated": true
+        },
+        "retry": {
+          "limit": 5
+        },
+        "sync": {
+          "prune": true,
+          "revision": "60db3978bed4a049ed91f4205263846a059438d2",
+          "source": {
+            "path": "k8s",
+            "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+            "targetRevision": "main"
+          }
+        }
+      },
+      "phase": "Succeeded",
+      "startedAt": "2026-11-28T14:22:51Z",
+      "syncResult": {
+        "resources": [
+          {
+            "group": "",
+            "hookPhase": "Running",
+            "kind": "ConfigMap",
+            "message": "configmap/geth-grafana-dashboard created",
+            "name": "geth-grafana-dashboard",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          },
+          {
+            "group": "",
+            "hookPhase": "Running",
+            "kind": "Service",
+            "message": "service/geth-dev created",
+            "name": "geth-dev",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          },
+          {
+            "group": "apps",
+            "hookPhase": "Running",
+            "images": [
+              "ethereum/client-go:v1.17.4"
+            ],
+            "kind": "StatefulSet",
+            "message": "statefulset.apps/geth-dev created",
+            "name": "geth-dev",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          },
+          {
+            "group": "monitoring.coreos.com",
+            "hookPhase": "Running",
+            "kind": "PrometheusRule",
+            "message": "prometheusrule.monitoring.coreos.com/geth-alerts created",
+            "name": "geth-alerts",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          },
+          {
+            "group": "monitoring.coreos.com",
+            "hookPhase": "Running",
+            "kind": "ServiceMonitor",
+            "message": "servicemonitor.monitoring.coreos.com/geth-dev created",
+            "name": "geth-dev",
+            "namespace": "default",
+            "status": "Synced",
+            "syncPhase": "Sync",
+            "version": "v1"
+          }
+        ],
+        "revision": "60db3978bed4a049ed91f4205263846a059438d2",
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      }
+    },
+    "reconciledAt": "2026-11-28T14:22:53Z",
+    "resourceHealthSource": "appTree",
+    "resources": [
+      {
+        "kind": "ConfigMap",
+        "name": "geth-grafana-dashboard",
+        "namespace": "default",
+        "status": "Synced",
+        "version": "v1"
+      },
+      {
+        "kind": "Service",
+        "name": "geth-dev",
+        "namespace": "default",
+        "status": "Synced",
+        "version": "v1"
+      },
+      {
+        "group": "apps",
+        "kind": "StatefulSet",
+        "name": "geth-dev",
+        "namespace": "default",
+        "status": "Synced",
+        "version": "v1"
+      },
+      {
+        "group": "monitoring.coreos.com",
+        "kind": "PrometheusRule",
+        "name": "geth-alerts",
+        "namespace": "default",
+        "status": "Synced",
+        "version": "v1"
+      },
+      {
+        "group": "monitoring.coreos.com",
+        "kind": "ServiceMonitor",
+        "name": "geth-dev",
+        "namespace": "default",
+        "status": "Synced",
+        "version": "v1"
+      }
+    ],
+    "sourceHydrator": {},
+    "sourceType": "Directory",
+    "summary": {
+      "images": [
+        "ethereum/client-go:v1.17.4"
+      ]
+    },
+    "sync": {
+      "comparedTo": {
+        "destination": {
+          "namespace": "default",
+          "server": "https://kubernetes.default.svc"
+        },
+        "source": {
+          "path": "k8s",
+          "repoURL": "https://github.com/2022148030/bay-node-operations.git",
+          "targetRevision": "main"
+        }
+      },
+      "revision": "60db3978bed4a049ed91f4205263846a059438d2",
+      "status": "Synced"
+    }
+  }
+}

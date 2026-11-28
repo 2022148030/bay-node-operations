@@ -1,0 +1,24 @@
+NAMESPACE            NAME                                                     READY   STATUS    RESTARTS   AGE     IP            NODE                       NOMINATED NODE   READINESS GATES
+argocd               argocd-application-controller-0                          1/1     Running   0          107s    10.244.0.21   bay-gitops-control-plane   <none>           <none>
+argocd               argocd-applicationset-controller-56846db5fb-8p6d8        1/1     Running   0          108s    10.244.0.17   bay-gitops-control-plane   <none>           <none>
+argocd               argocd-dex-server-5fd759dd9-4nlvh                        1/1     Running   0          108s    10.244.0.15   bay-gitops-control-plane   <none>           <none>
+argocd               argocd-notifications-controller-84cb67fc5d-dqpkv         1/1     Running   0          108s    10.244.0.16   bay-gitops-control-plane   <none>           <none>
+argocd               argocd-redis-86d4d669f7-pg96g                            1/1     Running   0          108s    10.244.0.18   bay-gitops-control-plane   <none>           <none>
+argocd               argocd-repo-server-966c64566-v2xb9                       1/1     Running   0          107s    10.244.0.19   bay-gitops-control-plane   <none>           <none>
+argocd               argocd-server-677c666df4-jcmc4                           1/1     Running   0          107s    10.244.0.20   bay-gitops-control-plane   <none>           <none>
+default              geth-dev-0                                               1/1     Running   0          25s     10.244.0.23   bay-gitops-control-plane   <none>           <none>
+kube-system          coredns-559f6c778d-9qv2j                                 1/1     Running   0          7m31s   10.244.0.4    bay-gitops-control-plane   <none>           <none>
+kube-system          coredns-559f6c778d-qrfnl                                 1/1     Running   0          7m31s   10.244.0.2    bay-gitops-control-plane   <none>           <none>
+kube-system          etcd-bay-gitops-control-plane                            1/1     Running   0          7m39s   172.20.0.2    bay-gitops-control-plane   <none>           <none>
+kube-system          kindnet-q7qcw                                            1/1     Running   0          7m31s   172.20.0.2    bay-gitops-control-plane   <none>           <none>
+kube-system          kube-apiserver-bay-gitops-control-plane                  1/1     Running   0          7m39s   172.20.0.2    bay-gitops-control-plane   <none>           <none>
+kube-system          kube-controller-manager-bay-gitops-control-plane         1/1     Running   0          7m39s   172.20.0.2    bay-gitops-control-plane   <none>           <none>
+kube-system          kube-proxy-dzjhr                                         1/1     Running   0          7m31s   172.20.0.2    bay-gitops-control-plane   <none>           <none>
+kube-system          kube-scheduler-bay-gitops-control-plane                  1/1     Running   0          7m39s   172.20.0.2    bay-gitops-control-plane   <none>           <none>
+local-path-storage   local-path-provisioner-75f7fc7dc5-bhv4x                  1/1     Running   0          7m31s   10.244.0.3    bay-gitops-control-plane   <none>           <none>
+monitoring           alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running   0          5m16s   10.244.0.12   bay-gitops-control-plane   <none>           <none>
+monitoring           monitoring-grafana-7569b7dc5b-48nfl                      3/3     Running   0          5m32s   10.244.0.9    bay-gitops-control-plane   <none>           <none>
+monitoring           monitoring-kube-prometheus-operator-6b77dd6c5b-j5gnz     1/1     Running   0          5m32s   10.244.0.6    bay-gitops-control-plane   <none>           <none>
+monitoring           monitoring-kube-state-metrics-7d94c4cbd8-7c7lw           1/1     Running   0          5m32s   10.244.0.7    bay-gitops-control-plane   <none>           <none>
+monitoring           monitoring-prometheus-node-exporter-pxvh9                1/1     Running   0          5m32s   172.20.0.2    bay-gitops-control-plane   <none>           <none>
+monitoring           prometheus-monitoring-kube-prometheus-prometheus-0       2/2     Running   0          5m16s   10.244.0.13   bay-gitops-control-plane   <none>           <none>

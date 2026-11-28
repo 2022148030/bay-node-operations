@@ -1,0 +1,10 @@
+{
+  "headRefName": "revert-incident-stall-blocks",
+  "mergeCommit": {
+    "oid": "fca7b8fe611868b08988ef76d0e22d67ebf31354"
+  },
+  "mergedAt": "2026-11-28T14:37:33Z",
+  "number": 4,
+  "title": "Revert incident drill and restore 12-second blocks",
+  "url": "https://github.com/2022148030/bay-node-operations/pull/4"
+}

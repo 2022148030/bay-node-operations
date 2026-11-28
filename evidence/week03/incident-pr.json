@@ -1,0 +1,10 @@
+{
+  "headRefName": "incident-stall-blocks",
+  "mergeCommit": {
+    "oid": "c4dafd3bb18f13540359ed008c9b3bb5e5871f0b"
+  },
+  "mergedAt": "2026-11-28T14:29:50Z",
+  "number": 3,
+  "title": "Incident drill: stall geth block production",
+  "url": "https://github.com/2022148030/bay-node-operations/pull/3"
+}

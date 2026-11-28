@@ -1,0 +1,43 @@
+LAST SEEN   TYPE      REASON                    OBJECT                                       MESSAGE
+22m         Normal    Starting                  node/bay-gitops-control-plane                Starting kubelet.
+22m         Normal    NodeAllocatableEnforced   node/bay-gitops-control-plane                Updated Node Allocatable limit across pods
+22m         Normal    NodeHasSufficientMemory   node/bay-gitops-control-plane                Node bay-gitops-control-plane status is now: NodeHasSufficientMemory
+22m         Normal    NodeHasNoDiskPressure     node/bay-gitops-control-plane                Node bay-gitops-control-plane status is now: NodeHasNoDiskPressure
+22m         Normal    NodeHasSufficientPID      node/bay-gitops-control-plane                Node bay-gitops-control-plane status is now: NodeHasSufficientPID
+22m         Normal    RegisteredNode            node/bay-gitops-control-plane                Node bay-gitops-control-plane event: Registered Node bay-gitops-control-plane in Controller
+22m         Normal    Starting                  node/bay-gitops-control-plane                
+22m         Normal    NodeReady                 node/bay-gitops-control-plane                Node bay-gitops-control-plane status is now: NodeReady
+15m         Normal    Provisioning              persistentvolumeclaim/chaindata-geth-dev-0   External provisioner is provisioning volume for claim "default/chaindata-geth-dev-0"
+15m         Normal    WaitForFirstConsumer      persistentvolumeclaim/chaindata-geth-dev-0   waiting for first consumer to be created before binding
+15m         Normal    SuccessfulCreate          statefulset/geth-dev                         Create Claim chaindata-geth-dev-0 Pod geth-dev-0 in StatefulSet geth-dev success
+10s         Normal    SuccessfulCreate          statefulset/geth-dev                         Create Pod geth-dev-0 in StatefulSet geth-dev successful
+15m         Normal    ExternalProvisioning      persistentvolumeclaim/chaindata-geth-dev-0   Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+15m         Normal    ProvisioningSucceeded     persistentvolumeclaim/chaindata-geth-dev-0   Successfully provisioned volume pvc-1520349c-8f3b-4b48-86f9-bd53a4fe3d63
+15m         Normal    Scheduled                 pod/geth-dev-0                               Successfully assigned default/geth-dev-0 to bay-gitops-control-plane
+15m         Normal    Pulling                   pod/geth-dev-0                               Pulling image "ethereum/client-go:v1.17.4"
+15m         Normal    Created                   pod/geth-dev-0                               Container created
+15m         Normal    Started                   pod/geth-dev-0                               Container started
+15m         Normal    Pulled                    pod/geth-dev-0                               Successfully pulled image "ethereum/client-go:v1.17.4" in 8.14s (8.14s including waiting). Image size: 25299437 bytes.
+13m         Normal    Killing                   pod/geth-dev-0                               Stopping container geth
+11s         Normal    SuccessfulDelete          statefulset/geth-dev                         Delete Pod geth-dev-0 in StatefulSet geth-dev successful
+13m         Warning   Unhealthy                 pod/geth-dev-0                               Readiness probe failed: dial tcp 10.244.0.23:8545: connect: connection refused
+13m         Normal    Scheduled                 pod/geth-dev-0                               Successfully assigned default/geth-dev-0 to bay-gitops-control-plane
+13m         Normal    Pulling                   pod/geth-dev-0                               Pulling image "ethereum/client-go:v1.17.5"
+13m         Normal    Started                   pod/geth-dev-0                               Container started
+13m         Normal    Pulled                    pod/geth-dev-0                               Successfully pulled image "ethereum/client-go:v1.17.5" in 10.899s (10.9s including waiting). Image size: 27494589 bytes.
+13m         Normal    Created                   pod/geth-dev-0                               Container created
+8m25s       Normal    Killing                   pod/geth-dev-0                               Stopping container geth
+8m23s       Normal    Scheduled                 pod/geth-dev-0                               Successfully assigned default/geth-dev-0 to bay-gitops-control-plane
+8m23s       Normal    Pulled                    pod/geth-dev-0                               Container image "ethereum/client-go:v1.17.5" already present on machine and can be accessed by the pod
+8m22s       Normal    Created                   pod/geth-dev-0                               Container created
+8m22s       Normal    Started                   pod/geth-dev-0                               Container started
+39s         Normal    Killing                   pod/geth-dev-0                               Stopping container geth
+38s         Normal    Scheduled                 pod/geth-dev-0                               Successfully assigned default/geth-dev-0 to bay-gitops-control-plane
+37s         Normal    Created                   pod/geth-dev-0                               Container created
+37s         Normal    Started                   pod/geth-dev-0                               Container started
+37s         Normal    Pulled                    pod/geth-dev-0                               Container image "ethereum/client-go:v1.17.5" already present on machine and can be accessed by the pod
+11s         Normal    Killing                   pod/geth-dev-0                               Stopping container geth
+10s         Normal    Scheduled                 pod/geth-dev-0                               Successfully assigned default/geth-dev-0 to bay-gitops-control-plane
+9s          Normal    Pulled                    pod/geth-dev-0                               Container image "ethereum/client-go:v1.17.5" already present on machine and can be accessed by the pod
+9s          Normal    Created                   pod/geth-dev-0                               Container created
+9s          Normal    Started                   pod/geth-dev-0                               Container started
