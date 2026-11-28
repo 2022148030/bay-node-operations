@@ -1,0 +1,96 @@
+{
+  "time": 1795876177.204343,
+  "block": 32,
+  "version": "Geth/v1.17.5-stable-9621c6ad/linux-amd64/go1.26.5",
+  "metrics": [
+    {
+      "metric": {
+        "__name__": "chain_head_block",
+        "container": "geth",
+        "endpoint": "metrics",
+        "instance": "10.244.0.24:6060",
+        "job": "geth-dev",
+        "namespace": "default",
+        "pod": "geth-dev-0",
+        "service": "geth-dev"
+      },
+      "value": [
+        1795876177.255,
+        "31"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "up",
+        "container": "geth",
+        "endpoint": "metrics",
+        "instance": "10.244.0.24:6060",
+        "job": "geth-dev",
+        "namespace": "default",
+        "pod": "geth-dev-0",
+        "service": "geth-dev"
+      },
+      "value": [
+        1795876177.255,
+        "1"
+      ]
+    }
+  ],
+  "alerts": [],
+  "alert_rules": [
+    {
+      "state": "inactive",
+      "name": "GethDown",
+      "query": "up{job=\"geth-dev\"} == 0",
+      "duration": 60,
+      "keepFiringFor": 0,
+      "labels": {
+        "severity": "critical"
+      },
+      "annotations": {
+        "summary": "geth-dev 메트릭을 1분 넘게 읽지 못함"
+      },
+      "alerts": [],
+      "health": "ok",
+      "evaluationTime": 0.00029372,
+      "lastEvaluation": "2026-11-28T14:29:10.625108012Z",
+      "type": "alerting"
+    },
+    {
+      "state": "inactive",
+      "name": "GethBlockStalled",
+      "query": "changes(max by (job) (chain_head_block)[2m:15s]) == 0",
+      "duration": 60,
+      "keepFiringFor": 0,
+      "labels": {
+        "severity": "warning"
+      },
+      "annotations": {
+        "summary": "geth-dev 블록 생성이 3분째 멈춤"
+      },
+      "alerts": [],
+      "health": "ok",
+      "evaluationTime": 0.000191795,
+      "lastEvaluation": "2026-11-28T14:29:10.625411427Z",
+      "type": "alerting"
+    },
+    {
+      "state": "inactive",
+      "name": "GethBlockStalledLong",
+      "query": "changes(max by (job) (chain_head_block)[5m:15s]) == 0",
+      "duration": 60,
+      "keepFiringFor": 0,
+      "labels": {
+        "severity": "critical"
+      },
+      "annotations": {
+        "summary": "geth-dev 블록 생성이 6분째 멈춤"
+      },
+      "alerts": [],
+      "health": "ok",
+      "evaluationTime": 0.000128296,
+      "lastEvaluation": "2026-11-28T14:29:10.62560991Z",
+      "type": "alerting"
+    }
+  ]
+}

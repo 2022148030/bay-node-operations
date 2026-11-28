@@ -1,0 +1,10 @@
+{
+  "headRefName": "upgrade-geth-1.17.5",
+  "mergeCommit": {
+    "oid": "70c1ce758d433f5e2e974f0e85dc3be5ae0fab09"
+  },
+  "mergedAt": "2026-11-28T14:24:17Z",
+  "number": 2,
+  "title": "Upgrade geth to v1.17.5 through GitOps",
+  "url": "https://github.com/2022148030/bay-node-operations/pull/2"
+}

@@ -1,0 +1,53 @@
+Prometheus
+
+Query
+Alerts
+Status
+Query
+Alerts
+Status
+Hiding groups with no matching rules
+Hiding 19 empty groups due to filters or no rules.Show empty groups
+
+geth
+
+/etc/prometheus/rules/prometheus-monitoring-kube-prometheus-prometheus-rulefiles-0/default-geth-alerts-be33a520-288a-4da3-b521-7c21cb9a1756.yaml
+
+FIRING (2)
+INACTIVE (1)
+
+GethBlockStalled
+
+FIRING (1)
+changes(max by (job) (chain_head_block)[2m:15s]) == 0
+for: 1m
+severity="warning"
+summary	geth-dev 블록 생성이 3분째 멈춤
+Alert labels	State	Active Since	Value
+
+alertname="GethBlockStalled"
+job="geth-dev"
+severity="warning"
+	
+FIRING
+	
+4m 31.881s
+	0
+
+GethBlockStalledLong
+
+FIRING (1)
+changes(max by (job) (chain_head_block)[5m:15s]) == 0
+for: 1m
+severity="critical"
+summary	geth-dev 블록 생성이 6분째 멈춤
+Alert labels	State	Active Since	Value
+
+alertname="GethBlockStalledLong"
+job="geth-dev"
+severity="critical"
+	
+FIRING
+	
+1m 32.343s
+	0

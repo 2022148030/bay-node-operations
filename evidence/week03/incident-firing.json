@@ -1,0 +1,151 @@
+{
+  "time": 1795876574.6075647,
+  "block": 34,
+  "version": "Geth/v1.17.5-stable-9621c6ad/linux-amd64/go1.26.5",
+  "metrics": [
+    {
+      "metric": {
+        "__name__": "chain_head_block",
+        "container": "geth",
+        "endpoint": "metrics",
+        "instance": "10.244.0.25:6060",
+        "job": "geth-dev",
+        "namespace": "default",
+        "pod": "geth-dev-0",
+        "service": "geth-dev"
+      },
+      "value": [
+        1795876574.647,
+        "34"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "up",
+        "container": "geth",
+        "endpoint": "metrics",
+        "instance": "10.244.0.25:6060",
+        "job": "geth-dev",
+        "namespace": "default",
+        "pod": "geth-dev-0",
+        "service": "geth-dev"
+      },
+      "value": [
+        1795876574.647,
+        "1"
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "metric": {
+        "__name__": "ALERTS",
+        "alertname": "GethBlockStalled",
+        "alertstate": "firing",
+        "job": "geth-dev",
+        "severity": "warning"
+      },
+      "value": [
+        1795876574.658,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "ALERTS",
+        "alertname": "GethBlockStalledLong",
+        "alertstate": "firing",
+        "job": "geth-dev",
+        "severity": "critical"
+      },
+      "value": [
+        1795876574.658,
+        "1"
+      ]
+    }
+  ],
+  "alert_rules": [
+    {
+      "state": "inactive",
+      "name": "GethDown",
+      "query": "up{job=\"geth-dev\"} == 0",
+      "duration": 60,
+      "keepFiringFor": 0,
+      "labels": {
+        "severity": "critical"
+      },
+      "annotations": {
+        "summary": "geth-dev 메트릭을 1분 넘게 읽지 못함"
+      },
+      "alerts": [],
+      "health": "ok",
+      "evaluationTime": 0.000411912,
+      "lastEvaluation": "2026-11-28T14:36:10.965984473Z",
+      "type": "alerting"
+    },
+    {
+      "state": "firing",
+      "name": "GethBlockStalled",
+      "query": "changes(max by (job) (chain_head_block)[2m:15s]) == 0",
+      "duration": 60,
+      "keepFiringFor": 0,
+      "labels": {
+        "severity": "warning"
+      },
+      "annotations": {
+        "summary": "geth-dev 블록 생성이 3분째 멈춤"
+      },
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "GethBlockStalled",
+            "job": "geth-dev",
+            "severity": "warning"
+          },
+          "annotations": {
+            "summary": "geth-dev 블록 생성이 3분째 멈춤"
+          },
+          "state": "firing",
+          "activeAt": "2026-11-28T14:32:10.407562723Z",
+          "value": "0e+00"
+        }
+      ],
+      "health": "ok",
+      "evaluationTime": 0.001189889,
+      "lastEvaluation": "2026-11-28T14:36:10.966413081Z",
+      "type": "alerting"
+    },
+    {
+      "state": "firing",
+      "name": "GethBlockStalledLong",
+      "query": "changes(max by (job) (chain_head_block)[5m:15s]) == 0",
+      "duration": 60,
+      "keepFiringFor": 0,
+      "labels": {
+        "severity": "critical"
+      },
+      "annotations": {
+        "summary": "geth-dev 블록 생성이 6분째 멈춤"
+      },
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "GethBlockStalledLong",
+            "job": "geth-dev",
+            "severity": "critical"
+          },
+          "annotations": {
+            "summary": "geth-dev 블록 생성이 6분째 멈춤"
+          },
+          "state": "firing",
+          "activeAt": "2026-11-28T14:35:10.407562723Z",
+          "value": "0e+00"
+        }
+      ],
+      "health": "ok",
+      "evaluationTime": 0.000755089,
+      "lastEvaluation": "2026-11-28T14:36:10.967647951Z",
+      "type": "alerting"
+    }
+  ]
+}

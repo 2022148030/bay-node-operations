@@ -1,0 +1,3069 @@
+{
+  "apiVersion": "v1",
+  "items": [
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "argocd-application-controller-0",
+        "namespace": "argocd",
+        "resourceVersion": "1664",
+        "uid": "5a2bd48a-63f1-4ae8-917a-1b5842ef97bc"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Successfully assigned argocd/argocd-application-controller-0 to bay-gitops-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-application-controller-0.18ec3b6ceaa9171f",
+        "namespace": "argocd",
+        "resourceVersion": "1673",
+        "uid": "8e7f4e81-0644-49c9-a3fa-a9162c3724c4"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:31Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-application-controller}",
+        "kind": "Pod",
+        "name": "argocd-application-controller-0",
+        "namespace": "argocd",
+        "resourceVersion": "1667",
+        "uid": "5a2bd48a-63f1-4ae8-917a-1b5842ef97bc"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:31Z",
+      "message": "Pulling image \"quay.io/argoproj/argocd:v3.6.3\"",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:31Z",
+        "name": "argocd-application-controller-0.18ec3b6d33e0f071",
+        "namespace": "argocd",
+        "resourceVersion": "1694",
+        "uid": "6533002e-7d12-4585-88d2-8cdefc4a22b1"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-application-controller}",
+        "kind": "Pod",
+        "name": "argocd-application-controller-0",
+        "namespace": "argocd",
+        "resourceVersion": "1667",
+        "uid": "5a2bd48a-63f1-4ae8-917a-1b5842ef97bc"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:10Z",
+      "message": "Successfully pulled image \"quay.io/argoproj/argocd:v3.6.3\" in 877ms (38.647s including waiting). Image size: 231128784 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:10Z",
+        "name": "argocd-application-controller-0.18ec3b7634554362",
+        "namespace": "argocd",
+        "resourceVersion": "1796",
+        "uid": "adc39242-ef40-4229-b286-34bfea2ed888"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-application-controller}",
+        "kind": "Pod",
+        "name": "argocd-application-controller-0",
+        "namespace": "argocd",
+        "resourceVersion": "1667",
+        "uid": "5a2bd48a-63f1-4ae8-917a-1b5842ef97bc"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:10Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:10Z",
+        "name": "argocd-application-controller-0.18ec3b7639b3fc4b",
+        "namespace": "argocd",
+        "resourceVersion": "1798",
+        "uid": "5a43efbc-2ce4-46a4-a732-5698e8507b64"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-application-controller}",
+        "kind": "Pod",
+        "name": "argocd-application-controller-0",
+        "namespace": "argocd",
+        "resourceVersion": "1667",
+        "uid": "5a2bd48a-63f1-4ae8-917a-1b5842ef97bc"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:10Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:10Z",
+        "name": "argocd-application-controller-0.18ec3b76447652ec",
+        "namespace": "argocd",
+        "resourceVersion": "1800",
+        "uid": "19b08b6a-7cdf-4f0d-ab33-01a5607c06de"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "StatefulSet",
+        "name": "argocd-application-controller",
+        "namespace": "argocd",
+        "resourceVersion": "1652",
+        "uid": "d00800cf-292e-42f3-a70c-c258a453de04"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Create Pod argocd-application-controller-0 in StatefulSet argocd-application-controller successful",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-application-controller.18ec3b6ce8c337a4",
+        "namespace": "argocd",
+        "resourceVersion": "1665",
+        "uid": "586ea8d9-0e3b-4c4e-aa6c-474363446d45"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "statefulset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "statefulset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:29Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "argocd-applicationset-controller-56846db5fb-8p6d8",
+        "namespace": "argocd",
+        "resourceVersion": "1596",
+        "uid": "87eb413d-31dc-46d9-a34e-36be5b990182"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:29Z",
+      "message": "Successfully assigned argocd/argocd-applicationset-controller-56846db5fb-8p6d8 to bay-gitops-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:29Z",
+        "name": "argocd-applicationset-controller-56846db5fb-8p6d8.18ec3b6cd11f9d91",
+        "namespace": "argocd",
+        "resourceVersion": "1620",
+        "uid": "41b3c7f8-9e57-435c-a589-23e30e30b9db"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:31Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-applicationset-controller}",
+        "kind": "Pod",
+        "name": "argocd-applicationset-controller-56846db5fb-8p6d8",
+        "namespace": "argocd",
+        "resourceVersion": "1605",
+        "uid": "87eb413d-31dc-46d9-a34e-36be5b990182"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:31Z",
+      "message": "Pulling image \"quay.io/argoproj/argocd:v3.6.3\"",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:31Z",
+        "name": "argocd-applicationset-controller-56846db5fb-8p6d8.18ec3b6d2e3bcb09",
+        "namespace": "argocd",
+        "resourceVersion": "1689",
+        "uid": "94e2eae4-4592-4bc2-bf12-8acd8b9453a0"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:07Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-applicationset-controller}",
+        "kind": "Pod",
+        "name": "argocd-applicationset-controller-56846db5fb-8p6d8",
+        "namespace": "argocd",
+        "resourceVersion": "1605",
+        "uid": "87eb413d-31dc-46d9-a34e-36be5b990182"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:07Z",
+      "message": "Successfully pulled image \"quay.io/argoproj/argocd:v3.6.3\" in 1.045s (36.057s including waiting). Image size: 231128784 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:07Z",
+        "name": "argocd-applicationset-controller-56846db5fb-8p6d8.18ec3b759453ccac",
+        "namespace": "argocd",
+        "resourceVersion": "1762",
+        "uid": "f9d25851-73e8-4534-bd0b-4725ebc575c0"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:07Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-applicationset-controller}",
+        "kind": "Pod",
+        "name": "argocd-applicationset-controller-56846db5fb-8p6d8",
+        "namespace": "argocd",
+        "resourceVersion": "1605",
+        "uid": "87eb413d-31dc-46d9-a34e-36be5b990182"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:07Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:07Z",
+        "name": "argocd-applicationset-controller-56846db5fb-8p6d8.18ec3b759824cf06",
+        "namespace": "argocd",
+        "resourceVersion": "1763",
+        "uid": "8098dab4-1403-4f3d-b9c9-146661554bc2"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:07Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-applicationset-controller}",
+        "kind": "Pod",
+        "name": "argocd-applicationset-controller-56846db5fb-8p6d8",
+        "namespace": "argocd",
+        "resourceVersion": "1605",
+        "uid": "87eb413d-31dc-46d9-a34e-36be5b990182"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:07Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:07Z",
+        "name": "argocd-applicationset-controller-56846db5fb-8p6d8.18ec3b75a18a8c41",
+        "namespace": "argocd",
+        "resourceVersion": "1766",
+        "uid": "04a4069d-0779-4b57-8960-85c9772d5d9e"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:29Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "argocd-applicationset-controller-56846db5fb",
+        "namespace": "argocd",
+        "resourceVersion": "1589",
+        "uid": "ac6db02f-925a-4fbc-bd3c-1ed907182ceb"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:29Z",
+      "message": "Created pod: argocd-applicationset-controller-56846db5fb-8p6d8",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:29Z",
+        "name": "argocd-applicationset-controller-56846db5fb.18ec3b6ccfe3dbfa",
+        "namespace": "argocd",
+        "resourceVersion": "1611",
+        "uid": "2ca6179d-76ae-4e99-85c2-980b37189553"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:29Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "argocd-applicationset-controller",
+        "namespace": "argocd",
+        "resourceVersion": "1587",
+        "uid": "0ffc2c00-71e1-47f1-b5de-a312133bc4e5"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:29Z",
+      "message": "Scaled up replica set argocd-applicationset-controller-56846db5fb from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:29Z",
+        "name": "argocd-applicationset-controller.18ec3b6ccd2a6d3f",
+        "namespace": "argocd",
+        "resourceVersion": "1591",
+        "uid": "f37dd61e-d724-46fc-a5f2-b37bccd61cbc"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:29Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh",
+        "namespace": "argocd",
+        "resourceVersion": "1595",
+        "uid": "bf323cbf-b660-47f3-8d07-adb54ed649ee"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:29Z",
+      "message": "Successfully assigned argocd/argocd-dex-server-5fd759dd9-4nlvh to bay-gitops-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:29Z",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh.18ec3b6cd0f9e13f",
+        "namespace": "argocd",
+        "resourceVersion": "1610",
+        "uid": "d9cdee7c-5317-409c-b247-c2e50f3243a6"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:31Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{copyutil}",
+        "kind": "Pod",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh",
+        "namespace": "argocd",
+        "resourceVersion": "1601",
+        "uid": "bf323cbf-b660-47f3-8d07-adb54ed649ee"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:31Z",
+      "message": "Pulling image \"quay.io/argoproj/argocd:v3.6.3\"",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:31Z",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh.18ec3b6d16eb1864",
+        "namespace": "argocd",
+        "resourceVersion": "1685",
+        "uid": "afdcfeb9-ce3f-48ca-ac3d-599e8eb5441a"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:06Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{copyutil}",
+        "kind": "Pod",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh",
+        "namespace": "argocd",
+        "resourceVersion": "1601",
+        "uid": "bf323cbf-b660-47f3-8d07-adb54ed649ee"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:06Z",
+      "message": "Successfully pulled image \"quay.io/argoproj/argocd:v3.6.3\" in 1.897s (35.403s including waiting). Image size: 231128784 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:06Z",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh.18ec3b7555ff4717",
+        "namespace": "argocd",
+        "resourceVersion": "1754",
+        "uid": "43a0b02f-5a36-4d50-8545-0b5933943672"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:06Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{copyutil}",
+        "kind": "Pod",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh",
+        "namespace": "argocd",
+        "resourceVersion": "1601",
+        "uid": "bf323cbf-b660-47f3-8d07-adb54ed649ee"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:06Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:06Z",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh.18ec3b7558f454e9",
+        "namespace": "argocd",
+        "resourceVersion": "1755",
+        "uid": "497d7cb5-5aac-4888-8479-2efa708b5485"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:06Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{copyutil}",
+        "kind": "Pod",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh",
+        "namespace": "argocd",
+        "resourceVersion": "1601",
+        "uid": "bf323cbf-b660-47f3-8d07-adb54ed649ee"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:06Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:06Z",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh.18ec3b75679eb1f8",
+        "namespace": "argocd",
+        "resourceVersion": "1756",
+        "uid": "906d7f35-6c8c-4f8c-a821-008d62557eb6"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:07Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{dex}",
+        "kind": "Pod",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh",
+        "namespace": "argocd",
+        "resourceVersion": "1601",
+        "uid": "bf323cbf-b660-47f3-8d07-adb54ed649ee"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:07Z",
+      "message": "Pulling image \"ghcr.io/dexidp/dex:v2.46.0\"",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:07Z",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh.18ec3b759c5f90f5",
+        "namespace": "argocd",
+        "resourceVersion": "1764",
+        "uid": "060470a0-9293-448c-af31-06416767b48e"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:23Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{dex}",
+        "kind": "Pod",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh",
+        "namespace": "argocd",
+        "resourceVersion": "1601",
+        "uid": "bf323cbf-b660-47f3-8d07-adb54ed649ee"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:23Z",
+      "message": "Successfully pulled image \"ghcr.io/dexidp/dex:v2.46.0\" in 12.001s (15.86s including waiting). Image size: 50565083 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:23Z",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh.18ec3b794f2162f9",
+        "namespace": "argocd",
+        "resourceVersion": "1839",
+        "uid": "05209691-be2e-4efd-b961-f3092a51ee4e"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:23Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{dex}",
+        "kind": "Pod",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh",
+        "namespace": "argocd",
+        "resourceVersion": "1601",
+        "uid": "bf323cbf-b660-47f3-8d07-adb54ed649ee"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:23Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:23Z",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh.18ec3b79540ce4c3",
+        "namespace": "argocd",
+        "resourceVersion": "1840",
+        "uid": "017f6a6f-5093-46f5-a3b8-a172a549500b"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:23Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{dex}",
+        "kind": "Pod",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh",
+        "namespace": "argocd",
+        "resourceVersion": "1601",
+        "uid": "bf323cbf-b660-47f3-8d07-adb54ed649ee"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:23Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:23Z",
+        "name": "argocd-dex-server-5fd759dd9-4nlvh.18ec3b7963fba9f6",
+        "namespace": "argocd",
+        "resourceVersion": "1841",
+        "uid": "713f5e31-608c-45f1-bf0c-b3ce6e5da6c8"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:29Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "argocd-dex-server-5fd759dd9",
+        "namespace": "argocd",
+        "resourceVersion": "1590",
+        "uid": "e5abac8e-6cd8-484a-84eb-b1f8acad741e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:29Z",
+      "message": "Created pod: argocd-dex-server-5fd759dd9-4nlvh",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:29Z",
+        "name": "argocd-dex-server-5fd759dd9.18ec3b6ccfcaea8e",
+        "namespace": "argocd",
+        "resourceVersion": "1600",
+        "uid": "a3c2a1ef-da55-4314-9d47-c6b50f5d4b07"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:29Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "argocd-dex-server",
+        "namespace": "argocd",
+        "resourceVersion": "1588",
+        "uid": "7ca1cf99-5300-4498-9411-c7a13a783b10"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:29Z",
+      "message": "Scaled up replica set argocd-dex-server-5fd759dd9 from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:29Z",
+        "name": "argocd-dex-server.18ec3b6ccde108f0",
+        "namespace": "argocd",
+        "resourceVersion": "1597",
+        "uid": "bdaae3d9-41be-4fde-84ff-a388d8bcbb24"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "argocd-notifications-controller-84cb67fc5d-dqpkv",
+        "namespace": "argocd",
+        "resourceVersion": "1607",
+        "uid": "76202057-0a53-43d9-b25d-fb8ba586357b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Successfully assigned argocd/argocd-notifications-controller-84cb67fc5d-dqpkv to bay-gitops-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-notifications-controller-84cb67fc5d-dqpkv.18ec3b6cd4014cc5",
+        "namespace": "argocd",
+        "resourceVersion": "1627",
+        "uid": "bad93aee-64d1-4a41-916a-85d3bc730805"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:31Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-notifications-controller}",
+        "kind": "Pod",
+        "name": "argocd-notifications-controller-84cb67fc5d-dqpkv",
+        "namespace": "argocd",
+        "resourceVersion": "1613",
+        "uid": "76202057-0a53-43d9-b25d-fb8ba586357b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:31Z",
+      "message": "Pulling image \"quay.io/argoproj/argocd:v3.6.3\"",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:31Z",
+        "name": "argocd-notifications-controller-84cb67fc5d-dqpkv.18ec3b6d14847b7a",
+        "namespace": "argocd",
+        "resourceVersion": "1683",
+        "uid": "8e3b5f53-aae2-4d1e-84e0-10ad68ff6f21"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:04Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-notifications-controller}",
+        "kind": "Pod",
+        "name": "argocd-notifications-controller-84cb67fc5d-dqpkv",
+        "namespace": "argocd",
+        "resourceVersion": "1613",
+        "uid": "76202057-0a53-43d9-b25d-fb8ba586357b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:04Z",
+      "message": "Successfully pulled image \"quay.io/argoproj/argocd:v3.6.3\" in 33.546s (33.546s including waiting). Image size: 231128784 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:04Z",
+        "name": "argocd-notifications-controller-84cb67fc5d-dqpkv.18ec3b74e4edb54f",
+        "namespace": "argocd",
+        "resourceVersion": "1743",
+        "uid": "42904722-273e-4f87-9ef4-56b0ad644987"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:04Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-notifications-controller}",
+        "kind": "Pod",
+        "name": "argocd-notifications-controller-84cb67fc5d-dqpkv",
+        "namespace": "argocd",
+        "resourceVersion": "1613",
+        "uid": "76202057-0a53-43d9-b25d-fb8ba586357b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:04Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:04Z",
+        "name": "argocd-notifications-controller-84cb67fc5d-dqpkv.18ec3b74e946cf60",
+        "namespace": "argocd",
+        "resourceVersion": "1744",
+        "uid": "bdcdee42-e883-4047-a9c7-ee36f315264b"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:05Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-notifications-controller}",
+        "kind": "Pod",
+        "name": "argocd-notifications-controller-84cb67fc5d-dqpkv",
+        "namespace": "argocd",
+        "resourceVersion": "1613",
+        "uid": "76202057-0a53-43d9-b25d-fb8ba586357b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:05Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:05Z",
+        "name": "argocd-notifications-controller-84cb67fc5d-dqpkv.18ec3b74fc626382",
+        "namespace": "argocd",
+        "resourceVersion": "1745",
+        "uid": "acb751bc-2aaa-4737-8e65-a8f52f4a80a2"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:29Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "argocd-notifications-controller-84cb67fc5d",
+        "namespace": "argocd",
+        "resourceVersion": "1598",
+        "uid": "39c0211f-79eb-4f4b-84da-cb143c1b0318"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:29Z",
+      "message": "Created pod: argocd-notifications-controller-84cb67fc5d-dqpkv",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:29Z",
+        "name": "argocd-notifications-controller-84cb67fc5d.18ec3b6cd1c6f18e",
+        "namespace": "argocd",
+        "resourceVersion": "1622",
+        "uid": "24715153-ce77-400d-a05a-ec14f820638f"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:29Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "argocd-notifications-controller",
+        "namespace": "argocd",
+        "resourceVersion": "1592",
+        "uid": "c16bee95-e5df-4a9b-8aa2-a623804fe195"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:29Z",
+      "message": "Scaled up replica set argocd-notifications-controller-84cb67fc5d from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:29Z",
+        "name": "argocd-notifications-controller.18ec3b6ccfe5b682",
+        "namespace": "argocd",
+        "resourceVersion": "1603",
+        "uid": "89a84508-3cc1-4223-a4fc-eda1b3dbd332"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "argocd-redis-86d4d669f7-pg96g",
+        "namespace": "argocd",
+        "resourceVersion": "1621",
+        "uid": "4fc858f4-d3cf-4cc3-8067-845713e5e232"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Successfully assigned argocd/argocd-redis-86d4d669f7-pg96g to bay-gitops-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-redis-86d4d669f7-pg96g.18ec3b6cd689cc03",
+        "namespace": "argocd",
+        "resourceVersion": "1631",
+        "uid": "d1db92b4-8f6b-48cf-a1b3-bb0df1cf5470"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:31Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{secret-init}",
+        "kind": "Pod",
+        "name": "argocd-redis-86d4d669f7-pg96g",
+        "namespace": "argocd",
+        "resourceVersion": "1628",
+        "uid": "4fc858f4-d3cf-4cc3-8067-845713e5e232"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:31Z",
+      "message": "Pulling image \"quay.io/argoproj/argocd:v3.6.3\"",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:31Z",
+        "name": "argocd-redis-86d4d669f7-pg96g.18ec3b6d309a98da",
+        "namespace": "argocd",
+        "resourceVersion": "1691",
+        "uid": "d536a455-27ad-4187-accc-ebbf614502f8"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:08Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{secret-init}",
+        "kind": "Pod",
+        "name": "argocd-redis-86d4d669f7-pg96g",
+        "namespace": "argocd",
+        "resourceVersion": "1628",
+        "uid": "4fc858f4-d3cf-4cc3-8067-845713e5e232"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:08Z",
+      "message": "Successfully pulled image \"quay.io/argoproj/argocd:v3.6.3\" in 884ms (36.902s including waiting). Image size: 231128784 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:08Z",
+        "name": "argocd-redis-86d4d669f7-pg96g.18ec3b75c90e3e42",
+        "namespace": "argocd",
+        "resourceVersion": "1773",
+        "uid": "9e404d78-07fc-43d9-81a2-6a535612b66b"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:08Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{secret-init}",
+        "kind": "Pod",
+        "name": "argocd-redis-86d4d669f7-pg96g",
+        "namespace": "argocd",
+        "resourceVersion": "1628",
+        "uid": "4fc858f4-d3cf-4cc3-8067-845713e5e232"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:08Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:08Z",
+        "name": "argocd-redis-86d4d669f7-pg96g.18ec3b75cc2ea59a",
+        "namespace": "argocd",
+        "resourceVersion": "1774",
+        "uid": "0c011784-0cf7-4a66-a01d-7d9e4c11698f"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:08Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{secret-init}",
+        "kind": "Pod",
+        "name": "argocd-redis-86d4d669f7-pg96g",
+        "namespace": "argocd",
+        "resourceVersion": "1628",
+        "uid": "4fc858f4-d3cf-4cc3-8067-845713e5e232"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:08Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:08Z",
+        "name": "argocd-redis-86d4d669f7-pg96g.18ec3b75d64c19fc",
+        "namespace": "argocd",
+        "resourceVersion": "1775",
+        "uid": "4aecb1bc-e96d-4704-8c5e-730ec6eb0f5f"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{redis}",
+        "kind": "Pod",
+        "name": "argocd-redis-86d4d669f7-pg96g",
+        "namespace": "argocd",
+        "resourceVersion": "1628",
+        "uid": "4fc858f4-d3cf-4cc3-8067-845713e5e232"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:09Z",
+      "message": "Pulling image \"public.ecr.aws/docker/library/redis:8.10.1-alpine\"",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:09Z",
+        "name": "argocd-redis-86d4d669f7-pg96g.18ec3b7614698fe2",
+        "namespace": "argocd",
+        "resourceVersion": "1792",
+        "uid": "ba4fdf5d-b3f3-408a-a439-7d415d17c8b3"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:32Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{redis}",
+        "kind": "Pod",
+        "name": "argocd-redis-86d4d669f7-pg96g",
+        "namespace": "argocd",
+        "resourceVersion": "1628",
+        "uid": "4fc858f4-d3cf-4cc3-8067-845713e5e232"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:32Z",
+      "message": "Successfully pulled image \"public.ecr.aws/docker/library/redis:8.10.1-alpine\" in 9.275s (23.122s including waiting). Image size: 39034760 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:32Z",
+        "name": "argocd-redis-86d4d669f7-pg96g.18ec3b7b77ff98a0",
+        "namespace": "argocd",
+        "resourceVersion": "1859",
+        "uid": "2b83aaaa-880d-46a5-bb57-890d983d4462"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:32Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{redis}",
+        "kind": "Pod",
+        "name": "argocd-redis-86d4d669f7-pg96g",
+        "namespace": "argocd",
+        "resourceVersion": "1628",
+        "uid": "4fc858f4-d3cf-4cc3-8067-845713e5e232"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:32Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:32Z",
+        "name": "argocd-redis-86d4d669f7-pg96g.18ec3b7b7bcc917c",
+        "namespace": "argocd",
+        "resourceVersion": "1860",
+        "uid": "1249949b-f602-4d6e-9eba-8f33c8249e06"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:33Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{redis}",
+        "kind": "Pod",
+        "name": "argocd-redis-86d4d669f7-pg96g",
+        "namespace": "argocd",
+        "resourceVersion": "1628",
+        "uid": "4fc858f4-d3cf-4cc3-8067-845713e5e232"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:33Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:33Z",
+        "name": "argocd-redis-86d4d669f7-pg96g.18ec3b7b84783f7d",
+        "namespace": "argocd",
+        "resourceVersion": "1861",
+        "uid": "1d725415-686e-4792-8719-c94441d26334"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "argocd-redis-86d4d669f7",
+        "namespace": "argocd",
+        "resourceVersion": "1608",
+        "uid": "53b8e8ca-1d81-4be2-ac84-1a6fe8dc65a9"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Created pod: argocd-redis-86d4d669f7-pg96g",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-redis-86d4d669f7.18ec3b6cd41d4a9a",
+        "namespace": "argocd",
+        "resourceVersion": "1629",
+        "uid": "610d0aec-6693-4ff3-aa7a-7335baf61803"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:29Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "argocd-redis",
+        "namespace": "argocd",
+        "resourceVersion": "1599",
+        "uid": "5d236271-8ddd-4097-8727-f17d6ec94f11"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:29Z",
+      "message": "Scaled up replica set argocd-redis-86d4d669f7 from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:29Z",
+        "name": "argocd-redis.18ec3b6cd28aefd5",
+        "namespace": "argocd",
+        "resourceVersion": "1619",
+        "uid": "dbf2913c-689e-4afc-8344-97fd23f59878"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "argocd-repo-server-966c64566-v2xb9",
+        "namespace": "argocd",
+        "resourceVersion": "1640",
+        "uid": "49f67f43-40ab-423b-84d0-802576e07424"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Successfully assigned argocd/argocd-repo-server-966c64566-v2xb9 to bay-gitops-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-repo-server-966c64566-v2xb9.18ec3b6ce0cfaba0",
+        "namespace": "argocd",
+        "resourceVersion": "1649",
+        "uid": "edcad189-0190-4f77-81a2-3ce975f1530d"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:31Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{copyutil}",
+        "kind": "Pod",
+        "name": "argocd-repo-server-966c64566-v2xb9",
+        "namespace": "argocd",
+        "resourceVersion": "1645",
+        "uid": "49f67f43-40ab-423b-84d0-802576e07424"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:31Z",
+      "message": "Pulling image \"quay.io/argoproj/argocd:v3.6.3\"",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:31Z",
+        "name": "argocd-repo-server-966c64566-v2xb9.18ec3b6d35038987",
+        "namespace": "argocd",
+        "resourceVersion": "1696",
+        "uid": "410d51c3-10f8-489e-8eab-1942aeb05add"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{copyutil}",
+        "kind": "Pod",
+        "name": "argocd-repo-server-966c64566-v2xb9",
+        "namespace": "argocd",
+        "resourceVersion": "1645",
+        "uid": "49f67f43-40ab-423b-84d0-802576e07424"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:11Z",
+      "message": "Successfully pulled image \"quay.io/argoproj/argocd:v3.6.3\" in 1.309s (39.938s including waiting). Image size: 231128784 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:11Z",
+        "name": "argocd-repo-server-966c64566-v2xb9.18ec3b7682653040",
+        "namespace": "argocd",
+        "resourceVersion": "1808",
+        "uid": "fcb24489-911c-4c28-860b-0b310bb107ae"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{copyutil}",
+        "kind": "Pod",
+        "name": "argocd-repo-server-966c64566-v2xb9",
+        "namespace": "argocd",
+        "resourceVersion": "1645",
+        "uid": "49f67f43-40ab-423b-84d0-802576e07424"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:11Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:11Z",
+        "name": "argocd-repo-server-966c64566-v2xb9.18ec3b7685a7ceea",
+        "namespace": "argocd",
+        "resourceVersion": "1809",
+        "uid": "858797dc-3e68-4e68-b224-f42567c2dcb1"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{copyutil}",
+        "kind": "Pod",
+        "name": "argocd-repo-server-966c64566-v2xb9",
+        "namespace": "argocd",
+        "resourceVersion": "1645",
+        "uid": "49f67f43-40ab-423b-84d0-802576e07424"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:11Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:11Z",
+        "name": "argocd-repo-server-966c64566-v2xb9.18ec3b7691f5f368",
+        "namespace": "argocd",
+        "resourceVersion": "1810",
+        "uid": "caf22166-5557-4183-9334-8f4c4fa67382"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:13Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-repo-server}",
+        "kind": "Pod",
+        "name": "argocd-repo-server-966c64566-v2xb9",
+        "namespace": "argocd",
+        "resourceVersion": "1645",
+        "uid": "49f67f43-40ab-423b-84d0-802576e07424"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:13Z",
+      "message": "Pulling image \"quay.io/argoproj/argocd:v3.6.3\"",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:13Z",
+        "name": "argocd-repo-server-966c64566-v2xb9.18ec3b77041e7257",
+        "namespace": "argocd",
+        "resourceVersion": "1816",
+        "uid": "bf3eb32e-c05c-4b0b-a2e5-0adac7154566"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:33Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-repo-server}",
+        "kind": "Pod",
+        "name": "argocd-repo-server-966c64566-v2xb9",
+        "namespace": "argocd",
+        "resourceVersion": "1645",
+        "uid": "49f67f43-40ab-423b-84d0-802576e07424"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:33Z",
+      "message": "Successfully pulled image \"quay.io/argoproj/argocd:v3.6.3\" in 976ms (20.077s including waiting). Image size: 231128784 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:33Z",
+        "name": "argocd-repo-server-966c64566-v2xb9.18ec3b7bb237214b",
+        "namespace": "argocd",
+        "resourceVersion": "1869",
+        "uid": "fe7d895d-2a86-4e44-b77e-e8b5d0b84b35"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:33Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-repo-server}",
+        "kind": "Pod",
+        "name": "argocd-repo-server-966c64566-v2xb9",
+        "namespace": "argocd",
+        "resourceVersion": "1645",
+        "uid": "49f67f43-40ab-423b-84d0-802576e07424"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:33Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:33Z",
+        "name": "argocd-repo-server-966c64566-v2xb9.18ec3b7bb54eb58b",
+        "namespace": "argocd",
+        "resourceVersion": "1870",
+        "uid": "fb5a419a-9697-4d8b-b673-d9c9f3e67523"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:34Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-repo-server}",
+        "kind": "Pod",
+        "name": "argocd-repo-server-966c64566-v2xb9",
+        "namespace": "argocd",
+        "resourceVersion": "1645",
+        "uid": "49f67f43-40ab-423b-84d0-802576e07424"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:34Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:34Z",
+        "name": "argocd-repo-server-966c64566-v2xb9.18ec3b7bbd59cccb",
+        "namespace": "argocd",
+        "resourceVersion": "1871",
+        "uid": "c0024323-e9f0-4e50-8f22-d719f984c996"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "argocd-repo-server-966c64566",
+        "namespace": "argocd",
+        "resourceVersion": "1636",
+        "uid": "2e3df246-5a5a-4849-8df1-0eab23dbae53"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Created pod: argocd-repo-server-966c64566-v2xb9",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-repo-server-966c64566.18ec3b6cdc83fc49",
+        "namespace": "argocd",
+        "resourceVersion": "1642",
+        "uid": "90e26018-4972-4715-b8fc-8c4c5b1783dd"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "argocd-repo-server",
+        "namespace": "argocd",
+        "resourceVersion": "1615",
+        "uid": "9439d096-b852-4446-b086-fe5fd1790fc8"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Scaled up replica set argocd-repo-server-966c64566 from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-repo-server.18ec3b6cdb31453e",
+        "namespace": "argocd",
+        "resourceVersion": "1641",
+        "uid": "a8d38d50-b9bc-48e6-b651-331a47ce371c"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "argocd-server-677c666df4-jcmc4",
+        "namespace": "argocd",
+        "resourceVersion": "1646",
+        "uid": "e7c6be1c-5a38-44b1-9967-00b2da0d9ba0"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Successfully assigned argocd/argocd-server-677c666df4-jcmc4 to bay-gitops-control-plane",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-server-677c666df4-jcmc4.18ec3b6ce4bdbfe9",
+        "namespace": "argocd",
+        "resourceVersion": "1658",
+        "uid": "e74d4a59-c578-4fc7-8c6f-112d5a70607f"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:31Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-server}",
+        "kind": "Pod",
+        "name": "argocd-server-677c666df4-jcmc4",
+        "namespace": "argocd",
+        "resourceVersion": "1651",
+        "uid": "e7c6be1c-5a38-44b1-9967-00b2da0d9ba0"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:31Z",
+      "message": "Pulling image \"quay.io/argoproj/argocd:v3.6.3\"",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:31Z",
+        "name": "argocd-server-677c666df4-jcmc4.18ec3b6d334c043b",
+        "namespace": "argocd",
+        "resourceVersion": "1693",
+        "uid": "43c8d863-2b36-4df1-b468-bb6f620e8b69"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-server}",
+        "kind": "Pod",
+        "name": "argocd-server-677c666df4-jcmc4",
+        "namespace": "argocd",
+        "resourceVersion": "1651",
+        "uid": "e7c6be1c-5a38-44b1-9967-00b2da0d9ba0"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:09Z",
+      "message": "Successfully pulled image \"quay.io/argoproj/argocd:v3.6.3\" in 922ms (37.779s including waiting). Image size: 231128784 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:09Z",
+        "name": "argocd-server-677c666df4-jcmc4.18ec3b76000a5f3d",
+        "namespace": "argocd",
+        "resourceVersion": "1782",
+        "uid": "1f5acd50-f74a-4bbc-a884-cf3ed7c62b57"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-server}",
+        "kind": "Pod",
+        "name": "argocd-server-677c666df4-jcmc4",
+        "namespace": "argocd",
+        "resourceVersion": "1651",
+        "uid": "e7c6be1c-5a38-44b1-9967-00b2da0d9ba0"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:09Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:09Z",
+        "name": "argocd-server-677c666df4-jcmc4.18ec3b7603d621f7",
+        "namespace": "argocd",
+        "resourceVersion": "1784",
+        "uid": "6d80d222-5f89-4dc6-9f1a-3790d9241a15"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{argocd-server}",
+        "kind": "Pod",
+        "name": "argocd-server-677c666df4-jcmc4",
+        "namespace": "argocd",
+        "resourceVersion": "1651",
+        "uid": "e7c6be1c-5a38-44b1-9967-00b2da0d9ba0"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:09Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:22:09Z",
+        "name": "argocd-server-677c666df4-jcmc4.18ec3b760aea4258",
+        "namespace": "argocd",
+        "resourceVersion": "1786",
+        "uid": "a8218bd7-589f-409d-9f19-bece1506a8f1"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "bay-gitops-control-plane",
+      "source": {
+        "component": "kubelet",
+        "host": "bay-gitops-control-plane"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "argocd-server-677c666df4",
+        "namespace": "argocd",
+        "resourceVersion": "1639",
+        "uid": "5f6fe7b6-960e-4091-aa50-8aaf09a1b2a9"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Created pod: argocd-server-677c666df4-jcmc4",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-server-677c666df4.18ec3b6ce159cc74",
+        "namespace": "argocd",
+        "resourceVersion": "1654",
+        "uid": "a2fea3c8-33c4-45e7-90c9-69d007b58cb7"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:21:30Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "argocd-server",
+        "namespace": "argocd",
+        "resourceVersion": "1632",
+        "uid": "32d6547d-5910-47ba-87e8-cb45736339b8"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:21:30Z",
+      "message": "Scaled up replica set argocd-server-677c666df4 from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-28T14:21:30Z",
+        "name": "argocd-server.18ec3b6ce2abfbaa",
+        "namespace": "argocd",
+        "resourceVersion": "1653",
+        "uid": "1880c3f4-2f9b-4c55-8103-4139a7ef429e"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:51Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "1901",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:51Z",
+      "message": "Initiated automated sync to '60db3978bed4a049ed91f4205263846a059438d2'",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:22:51Z",
+        "name": "geth-dev.18ec3b7fe9b3faf5",
+        "namespace": "argocd",
+        "resourceVersion": "1914",
+        "uid": "dc59539a-c451-4fd4-88b2-bbf3744f0d7b"
+      },
+      "reason": "OperationStarted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:51Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "1901",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:51Z",
+      "message": "Updated sync status:  -> OutOfSync",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:22:51Z",
+        "name": "geth-dev.18ec3b7fea58ef74",
+        "namespace": "argocd",
+        "resourceVersion": "1915",
+        "uid": "3fbbf1c5-d453-4e19-a3f0-2439e6cb1862"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:52Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "1901",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:52Z",
+      "message": "Updated health status:  -> Missing",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:22:52Z",
+        "name": "geth-dev.18ec3b7fead46951",
+        "namespace": "argocd",
+        "resourceVersion": "1917",
+        "uid": "94cba94f-ef33-4037-9516-da4b1605874c"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:52Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "1918",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:52Z",
+      "message": "Updated health status: Missing -> Healthy",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:22:52Z",
+        "name": "geth-dev.18ec3b800c0e0545",
+        "namespace": "argocd",
+        "resourceVersion": "1920",
+        "uid": "307893ab-1e66-4cc8-869f-243f58c6245b"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:52Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "1923",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:52Z",
+      "message": "Updated health status: Healthy -> Progressing (Caused by apps/StatefulSet:default/geth-dev)",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:22:52Z",
+        "name": "geth-dev.18ec3b8013072d7a",
+        "namespace": "argocd",
+        "resourceVersion": "1929",
+        "uid": "8ce1765f-ec96-4d0f-a9b6-8efa3ffd0833"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:52Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "1913",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:52Z",
+      "message": "Sync operation to 60db3978bed4a049ed91f4205263846a059438d2 succeeded",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:22:52Z",
+        "name": "geth-dev.18ec3b802646a932",
+        "namespace": "argocd",
+        "resourceVersion": "1949",
+        "uid": "3356847c-510c-4a2d-bb59-50f23328d1b6"
+      },
+      "reason": "OperationCompleted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:22:53Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "1950",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:22:53Z",
+      "message": "Updated sync status: OutOfSync -> Synced",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:22:53Z",
+        "name": "geth-dev.18ec3b8029797902",
+        "namespace": "argocd",
+        "resourceVersion": "1951",
+        "uid": "63a2b4b8-c6dc-4813-a5f9-be4a64e0b4b5"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:23:12Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "1952",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:23:12Z",
+      "message": "Updated health status: Progressing -> Healthy",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:23:12Z",
+        "name": "geth-dev.18ec3b84a2b55f26",
+        "namespace": "argocd",
+        "resourceVersion": "2014",
+        "uid": "53fae23a-865f-4e99-b605-100a9ecd8712"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:24:25Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2115",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:24:25Z",
+      "message": "Initiated automated sync to '70c1ce758d433f5e2e974f0e85dc3be5ae0fab09'",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:24:25Z",
+        "name": "geth-dev.18ec3b95964a6afd",
+        "namespace": "argocd",
+        "resourceVersion": "2119",
+        "uid": "9aa3c626-e484-42f2-83c1-cb085e7fc557"
+      },
+      "reason": "OperationStarted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:24:25Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2115",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:24:25Z",
+      "message": "Updated sync status: Synced -> OutOfSync",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:24:25Z",
+        "name": "geth-dev.18ec3b95974449af",
+        "namespace": "argocd",
+        "resourceVersion": "2121",
+        "uid": "2e5823ab-f989-4b84-8566-604d75de906a"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:24:26Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2123",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:24:26Z",
+      "message": "Updated sync status: OutOfSync -> Synced",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:24:26Z",
+        "name": "geth-dev.18ec3b9601d97754",
+        "namespace": "argocd",
+        "resourceVersion": "2135",
+        "uid": "1be5cd75-5689-41e2-bd7d-c93422490759"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:24:26Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2123",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:24:26Z",
+      "message": "Updated health status: Healthy -> Progressing (Caused by apps/StatefulSet:default/geth-dev)",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:24:26Z",
+        "name": "geth-dev.18ec3b9602ef94fe",
+        "namespace": "argocd",
+        "resourceVersion": "2136",
+        "uid": "604a50d0-d89a-4c33-8651-1b020bc02ab6"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:24:26Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2118",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:24:26Z",
+      "message": "Sync operation to 70c1ce758d433f5e2e974f0e85dc3be5ae0fab09 succeeded",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:24:26Z",
+        "name": "geth-dev.18ec3b96066f2c6e",
+        "namespace": "argocd",
+        "resourceVersion": "2140",
+        "uid": "cc6583eb-c2aa-47e6-94c5-8d429fa2d4bb"
+      },
+      "reason": "OperationCompleted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:24:44Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2158",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:24:44Z",
+      "message": "Updated health status: Progressing -> Healthy",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:24:44Z",
+        "name": "geth-dev.18ec3b9a39e25bef",
+        "namespace": "argocd",
+        "resourceVersion": "2198",
+        "uid": "b281ad79-5328-4e79-be55-57ff5a88888e"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:29:57Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2635",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:29:57Z",
+      "message": "Initiated automated sync to 'c4dafd3bb18f13540359ed008c9b3bb5e5871f0b'",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:29:57Z",
+        "name": "geth-dev.18ec3be2fa3e128d",
+        "namespace": "argocd",
+        "resourceVersion": "2637",
+        "uid": "09a0d87b-87ac-4344-8b58-a3d6bace67b3"
+      },
+      "reason": "OperationStarted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:29:57Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2635",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:29:57Z",
+      "message": "Updated sync status: Synced -> OutOfSync",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:29:57Z",
+        "name": "geth-dev.18ec3be2fafaf73b",
+        "namespace": "argocd",
+        "resourceVersion": "2638",
+        "uid": "14307212-31e7-4a0b-8684-f91618434c20"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:29:58Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2641",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:29:58Z",
+      "message": "Updated sync status: OutOfSync -> Synced",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:29:58Z",
+        "name": "geth-dev.18ec3be3516e9302",
+        "namespace": "argocd",
+        "resourceVersion": "2653",
+        "uid": "03061a4a-87ae-46ad-b9a0-5d6d2c1fe1c3"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:29:58Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2641",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:29:58Z",
+      "message": "Updated health status: Healthy -> Progressing (Caused by apps/StatefulSet:default/geth-dev)",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:29:58Z",
+        "name": "geth-dev.18ec3be352234723",
+        "namespace": "argocd",
+        "resourceVersion": "2654",
+        "uid": "7fcdd24c-62f4-4792-8ef5-ad0630190de6"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:29:59Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2636",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:29:59Z",
+      "message": "Sync operation to c4dafd3bb18f13540359ed008c9b3bb5e5871f0b succeeded",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:29:59Z",
+        "name": "geth-dev.18ec3be357e305dc",
+        "namespace": "argocd",
+        "resourceVersion": "2658",
+        "uid": "7087ea90-3436-4de6-959f-b6ffd360797d"
+      },
+      "reason": "OperationCompleted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:30:08Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "2659",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:30:08Z",
+      "message": "Updated health status: Progressing -> Healthy",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:30:08Z",
+        "name": "geth-dev.18ec3be57ca2904c",
+        "namespace": "argocd",
+        "resourceVersion": "2700",
+        "uid": "0b65c93b-aabf-49fa-b46b-07b37e16532b"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:37:42Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3335",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:37:42Z",
+      "message": "Initiated automated sync to 'fca7b8fe611868b08988ef76d0e22d67ebf31354'",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:37:42Z",
+        "name": "geth-dev.18ec3c4f3003dc26",
+        "namespace": "argocd",
+        "resourceVersion": "3340",
+        "uid": "e3ce841f-4a6b-4a34-a3ef-3acaa5c9bd4d"
+      },
+      "reason": "OperationStarted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:37:42Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3335",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:37:42Z",
+      "message": "Updated sync status: Synced -> OutOfSync",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:37:42Z",
+        "name": "geth-dev.18ec3c4f30b3faa3",
+        "namespace": "argocd",
+        "resourceVersion": "3341",
+        "uid": "f9b0ad9a-fe3c-4e1b-b26e-72c19da9106c"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:37:43Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3344",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:37:43Z",
+      "message": "Updated sync status: OutOfSync -> Synced",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:37:43Z",
+        "name": "geth-dev.18ec3c4f7cfe356c",
+        "namespace": "argocd",
+        "resourceVersion": "3352",
+        "uid": "a59e628a-8354-461b-b53b-346e81acd135"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:37:43Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3344",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:37:43Z",
+      "message": "Updated health status: Healthy -> Progressing (Caused by apps/StatefulSet:default/geth-dev)",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:37:43Z",
+        "name": "geth-dev.18ec3c4f7d8a7d54",
+        "namespace": "argocd",
+        "resourceVersion": "3353",
+        "uid": "63254b62-9fb7-4ecf-b224-6100f5eef681"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:37:43Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3339",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:37:43Z",
+      "message": "Sync operation to fca7b8fe611868b08988ef76d0e22d67ebf31354 succeeded",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:37:43Z",
+        "name": "geth-dev.18ec3c4f829a54c3",
+        "namespace": "argocd",
+        "resourceVersion": "3357",
+        "uid": "f6f07175-3f62-4fdb-912f-3a9d7c473036"
+      },
+      "reason": "OperationCompleted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:37:52Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3358",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:37:52Z",
+      "message": "Updated health status: Progressing -> Healthy",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:37:52Z",
+        "name": "geth-dev.18ec3c519874573d",
+        "namespace": "argocd",
+        "resourceVersion": "3401",
+        "uid": "15cbfdc8-8de6-4f8f-b250-7d95e55b5705"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:38:12Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3402",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:38:12Z",
+      "message": "Initiated automated sync to 'fca7b8fe611868b08988ef76d0e22d67ebf31354'",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:38:12Z",
+        "name": "geth-dev.18ec3c5658734ef9",
+        "namespace": "argocd",
+        "resourceVersion": "3441",
+        "uid": "1ade0973-8cf8-4e48-931f-b71c803e2510"
+      },
+      "reason": "OperationStarted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:38:12Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3402",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:38:12Z",
+      "message": "Updated sync status: Synced -> OutOfSync",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:38:12Z",
+        "name": "geth-dev.18ec3c56590afd9d",
+        "namespace": "argocd",
+        "resourceVersion": "3443",
+        "uid": "982b3949-7c04-476e-b9c6-085ffda7dbed"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:38:13Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3440",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:38:13Z",
+      "message": "Partial sync operation to fca7b8fe611868b08988ef76d0e22d67ebf31354 succeeded",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:38:13Z",
+        "name": "geth-dev.18ec3c56742e9262",
+        "namespace": "argocd",
+        "resourceVersion": "3448",
+        "uid": "e335129f-579f-4d99-9edf-3291d759cc11"
+      },
+      "reason": "OperationCompleted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:38:13Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3450",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:38:13Z",
+      "message": "Updated sync status: OutOfSync -> Synced",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:38:13Z",
+        "name": "geth-dev.18ec3c567cfdb4f4",
+        "namespace": "argocd",
+        "resourceVersion": "3454",
+        "uid": "4146c2cf-51e6-456b-b133-87584d39a910"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:38:13Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3450",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:38:13Z",
+      "message": "Updated health status: Healthy -> Progressing (Caused by apps/StatefulSet:default/geth-dev)",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:38:13Z",
+        "name": "geth-dev.18ec3c567d82d2ba",
+        "namespace": "argocd",
+        "resourceVersion": "3455",
+        "uid": "23c4a0e3-db7e-499c-9515-ac605db7fd22"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-28T14:38:20Z",
+      "involvedObject": {
+        "apiVersion": "argoproj.io/v1alpha1",
+        "kind": "Application",
+        "name": "geth-dev",
+        "namespace": "argocd",
+        "resourceVersion": "3476",
+        "uid": "7e0c1d80-0ce3-4be1-8e39-154a7334b3a4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-28T14:38:20Z",
+      "message": "Updated health status: Progressing -> Healthy",
+      "metadata": {
+        "annotations": {
+          "dest-namespace": "default",
+          "dest-server": "https://kubernetes.default.svc"
+        },
+        "creationTimestamp": "2026-11-28T14:38:20Z",
+        "name": "geth-dev.18ec3c5828b547eb",
+        "namespace": "argocd",
+        "resourceVersion": "3491",
+        "uid": "2fc5bd4d-4028-41e6-ac9b-b25e80c7ea61"
+      },
+      "reason": "ResourceUpdated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "argocd-application-controller"
+      },
+      "type": "Normal"
+    }
+  ],
+  "kind": "List",
+  "metadata": {
+    "resourceVersion": ""
+  }
+}

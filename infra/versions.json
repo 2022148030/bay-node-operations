@@ -1,0 +1,18 @@
+{
+  "helm": {
+    "version": "v4.3.2",
+    "sha256": "77c5c782aaef1abbfafe75b88412d2b6df8e4a36d14522273397f0d02c6ecc29"
+  },
+  "monitoring": {
+    "name": "prometheus-community/kube-prometheus-stack",
+    "version": "94.2.0",
+    "app_version": "v0.95.2",
+    "description": "kube-prometheus-stack collects Kubernetes manifests, Grafana dashboards, and Prometheus rules combined with documentation and scripts to provide easy to operate end-to-end Kubernetes cluster monitoring with Prometheus using the Prometheus Operator."
+  },
+  "argocd": {
+    "version": "v3.6.3",
+    "manifest_sha256": "22b404352546b3bd000cd8354de793e8ca748fc8f3b2798cefe397dc4cafef27"
+  },
+  "kubernetes": "v1.37.0",
+  "geth": "v1.17.5"
+}

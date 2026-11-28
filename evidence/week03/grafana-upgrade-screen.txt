@@ -1,0 +1,15 @@
+Last 30 minutes
+KST
+Refresh
+5s
+Block height (12-second blocks)
+geth-dev
+geth-dev
+Pending transactions
+geth-dev
+geth-dev
+Geth scrape availability (1 = UP)
+geth-dev
+geth-dev
+Block-stall alerts (1 = active)
+Powered by

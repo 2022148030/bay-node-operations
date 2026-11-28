@@ -1,0 +1,83 @@
+Prometheus
+
+Query
+Alerts
+Status
+Query
+Alerts
+Status
+Hiding groups with no matching rules
+Hiding 15 empty groups due to filters or no rules.Show empty groups
+
+geth
+
+/etc/prometheus/rules/prometheus-monitoring-kube-prometheus-prometheus-rulefiles-0/default-geth-alerts-be33a520-288a-4da3-b521-7c21cb9a1756.yaml
+
+PENDING (1)
+INACTIVE (2)
+
+GethDown
+
+GethBlockStalled
+
+PENDING (1)
+changes(max by (job) (chain_head_block)[2m:15s]) == 0
+for: 1m
+severity="warning"
+summary	geth-dev 블록 생성이 3분째 멈춤
+Alert labels	State	Active Since	Value
+
+alertname="GethBlockStalled"
+job="geth-dev"
+severity="warning"
+	
+PENDING
+	
+27.687s
+	0
+
+GethBlockStalledLong
+
+changes(max by (job) (chain_head_block)[5m:15s]) == 0
+for: 1m
+severity="critical"
+summary	geth-dev 블록 생성이 6분째 멈춤
+
+alertmanager.rules
+
+/etc/prometheus/rules/prometheus-monitoring-kube-prometheus-prometheus-rulefiles-0/monitoring-monitoring-kube-prometheus-alertmanager.rules-5218957b-a79e-4d34-a085-e50715c21d5a.yaml
+
+INACTIVE (9)
+
+AlertmanagerClusterCrashlooping
+
+kubernetes-apps
+
+/etc/prometheus/rules/prometheus-monitoring-kube-prometheus-prometheus-rulefiles-0/monitoring-monitoring-kube-prometheus-kubernetes-apps-5ffe2124-30e9-4205-9cea-6e732b1661a8.yaml
+
+INACTIVE (17)
+
+KubePdbNotEnoughHealthyPods
+
+KubeDeploymentGenerationMismatch
+
+KubeStatefulSetGenerationMismatch
+
+kubernetes-system-controller-manager
+
+/etc/prometheus/rules/prometheus-monitoring-kube-prometheus-prometheus-rulefiles-0/monitoring-monitoring-kube-prometheus-kubernetes-system-controller-manager-b7c8b958-55f6-41ab-9ae2-89bfa860ccff.yaml
+
+PENDING (1)
+INACTIVE (1)
+
+KubeControllerManagerInstanceUnreachable
+
+PENDING (1)
+
+prometheus
+
+/etc/prometheus/rules/prometheus-monitoring-kube-prometheus-prometheus-rulefiles-0/monitoring-monitoring-kube-prometheus-prometheus-40d5ff10-efb2-4d64-a8e7-cae7edfadc27.yaml
+
+INACTIVE (23)
+
+PrometheusTargetLimitHit

@@ -1,0 +1,34 @@
+{
+  "incident_merge": 1795876190.0,
+  "last_block_timestamp": 1795876193,
+  "stalled_block": 34,
+  "GethBlockStalled": {
+    "first_firing": 1795876390.407,
+    "from_last_block_seconds": 197.40700006484985,
+    "from_pr_merge_seconds": 200.40700006484985
+  },
+  "GethBlockStalledLong": {
+    "first_firing": 1795876570.407,
+    "from_last_block_seconds": 377.40700006484985,
+    "from_pr_merge_seconds": 380.40700006484985
+  },
+  "recovery": {
+    "merged": 1795876653.0,
+    "resolved_observed": 1795876691.1621249,
+    "merge_to_resolution_seconds": 38.16212487220764
+  },
+  "upgrade_rpc": {
+    "failed_sample_count": 2,
+    "first_failure": 1795875868.6833675,
+    "last_failure": 1795875873.7864614,
+    "failure_observation_span_seconds": 5.103093862533569,
+    "last_success_to_first_success_seconds": 17.273182153701782
+  },
+  "selfheal": {
+    "started_at": 1795876692.358593,
+    "old_pod_uid": "3eed9916-9858-4785-a0ed-7ae6cb86309d",
+    "replica_restored_seconds": 2.9701168537139893,
+    "ready_seconds": 10.345536708831787,
+    "final_version": "Geth/v1.17.5-stable-9621c6ad/linux-amd64/go1.26.5"
+  }
+}
